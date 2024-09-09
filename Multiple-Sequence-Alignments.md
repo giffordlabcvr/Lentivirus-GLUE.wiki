@@ -1,4 +1,8 @@
-Multiple sequence alignments (MSAs) are the fundamental tool for comparative genomic analysis. MSAs in Lentivirus-GLUE are linked using GLUE's **constrained MSA tree** data structure, which links MSAs across taxonomic levels, using common reference sequences.
+ Multiple sequence alignments (MSAs) are the basic currency of comparative genomic analysis. MSAs constructed in this study are linked together using GLUE's constrained MSA tree data structure.
+
+A 'constrained MSA' is an alignment in which the coordinate space is defined by a selected reference sequence. Where alignment members contain insertions relative to the reference sequence, the inserted sequences are recorded and stored (i.e. sequence data is never deleted).
+
+GLUE projects have the option of using a data structure called an alignment tree to link constrained MSAs representing different taxonomic levels, and we've used this approach in Lentivirus-GLUE. 
 
 ![Alignment tree](../assets/images/lentivirus-msa-tree.png)
 
