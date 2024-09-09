@@ -4,7 +4,7 @@ A 'constrained MSA' is an alignment in which the coordinate space is defined by 
 
 GLUE projects have the option of using a data structure called an alignment tree to link constrained MSAs representing different taxonomic levels, and we've used this approach in Lentivirus-GLUE. 
 
-![Alignment tree](../assets/images/lentivirus-msa-tree.png)
+![Alignment tree](./images/lentivirus-msa-tree.png)
 
 Example alignments include:
 
