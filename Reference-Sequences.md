@@ -1,4 +1,4 @@
-Lentivirus-GLUE contains **reference sequences** for all known lentivirus species. These reference sequences are linked to auxiliary data in [tabular format](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/tabular/core/lenti-reference-data.tsv).
+Lentivirus-GLUE contains master **reference sequences** for all known lentivirus species. These reference sequences are linked to auxiliary data in [tabular format](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/tabular/core/lenti-reference-data.tsv).
 
 This project includes 'master' reference sequences for each lentivirus species:
 
