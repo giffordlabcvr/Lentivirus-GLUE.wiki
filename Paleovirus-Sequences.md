@@ -1,0 +1,1 @@
+Paleovirus sequences were identified via database-integrated genome screening (DIGS) using the [DIGS tool](https://giffordlabcvr.github.io/DIGS-tool/).
