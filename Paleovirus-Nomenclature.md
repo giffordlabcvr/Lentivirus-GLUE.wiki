@@ -1,7 +1,3 @@
-### **ERV Nomenclature**
-
----
-
 We have applied a [systematic approach](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1) to naming ERVs.
 
 Each element was assigned a unique identifier (ID) constructed from a defined set of components.
