@@ -2,3 +2,6 @@ Since the 1950s, a range of [lentiviruses](http://viralzone.expasy.org/all_by_sp
 
 Lentivirus-GLUE is a data resource designed to facilitate comparative analysis of lentivirus genomes. It was created using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) software environment.
 
+Since the emergence of the SARS-COV2 pandemic, many have become familiar with the use of **virus genome data** to track the spread and evolution of pathogenic viruses—e.g. via tools such as [**NextStrain**](https://nextstrain.org/ncov/gisaid/global). However, it is less widely appreciated that the same kinds of data sets and comparative genomic approaches can also be used to explore the structural and functional basis of virus adaptations.
+
+GLUE provides an extensible platform for implementing computational genomic analysis of viruses in an **efficient, standardised, and reproducible** way.
