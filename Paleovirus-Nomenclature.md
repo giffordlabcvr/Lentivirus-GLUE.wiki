@@ -8,9 +8,8 @@ The **first component** is the classifier ‘ERV’ (endogenous retrovirus).
 
 The **second component** is a composite of two distinct subcomponents separated by a period:
 
-(i) the name of ERV group;  
-(ii) a numeric ID that uniquely identifies the insertion.  
-The numeric ID is an integer that identifies a unique insertion locus that arose as a consequence of an initial germline infection. Thus, orthologous copies in different species are given the same number.
+(i) the name of lentivirus species the ERV derives from;  
+(ii) a numeric ID that identifies a unique insertion locus. Orthologous copies in different species are given the same number.
 
 The **third component** of the ID defines the set of host species in which the ortholog occurs.
 
