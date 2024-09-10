@@ -26,5 +26,5 @@
 2. **[[Paleovirus Schema Extensions]]**
 3. **[[Paleovirus Reference Sequences]]**
 4. **[[Paleovirus Metadata]]**
-
-
+5. **[[Paleovirus MSAs]]**
+6. **[[Paleovirus Nomenclature]]**
