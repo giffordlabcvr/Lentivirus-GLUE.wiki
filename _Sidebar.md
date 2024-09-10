@@ -22,9 +22,7 @@
 
 ## Paleovirus Projects
 
-1. **[[Primate lentiviruses]]**
-2. **[[Small ruminant lentiviruses]]**
-3. **[[Feline lentiviruses]]**
-4. **[[Equine lentiviruses]]**
-5. **[[Endogenous lentiviruses]]**
+1. **[[Paleovirus Background]]**
+2. **[[Paleovirus Schema Extensions]]**
+
 
