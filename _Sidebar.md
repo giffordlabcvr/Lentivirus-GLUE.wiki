@@ -20,7 +20,7 @@
 3. **[[Feline lentiviruses]]**
 4. **[[Equine lentiviruses]]**
 
-## Paleovirus Projects
+## Paleovirus Project
 
 1. **[[Paleovirus Background]]**
 2. **[[Paleovirus Schema Extensions]]**
