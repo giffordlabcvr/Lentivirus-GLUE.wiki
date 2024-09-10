@@ -4,6 +4,6 @@ To support genomic analysis of HIV-1 a number of bespoke HIV-1 sequence database
 
 However, the success of the Los Alamos database has also highlighted the challenges of maintaining these kinds of sequence-based resources over the longer term. Unfortunately, most databases are only funded for a few years, after which there is often little or no resource for longer-term maintenance.
 
-The HIV-GLUE project is an effort to establish a version-controlled, community-supported resource for comparative genomic analysis of HIV-1 genomes. We have replicated much of the functionality of the Los Alamos database while also using a software development model that we think will help underpin the maintenance of the resource over the longer term.
+The Lentivirus-GLUE project is an effort to establish a version-controlled, community-supported resource for comparative genomic analysis of HIV-1 and other lentiviruses. 
 
 This project is supported via the [Centre for HIV RNA studies](https://crna.med.umich.edu/).
