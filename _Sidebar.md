@@ -25,4 +25,6 @@
 1. **[[Paleovirus Background]]**
 2. **[[Paleovirus Schema Extensions]]**
 3. **[[Paleovirus Reference Sequences]]**
+4. **[[Paleovirus Metadata]]**
+
 
