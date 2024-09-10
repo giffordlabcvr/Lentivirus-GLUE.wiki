@@ -12,3 +12,11 @@
 3. **[[Sequence Data]]**
 4. **[[Reference Sequences]]**
 5. **[[Multiple Sequence Alignments]]**
+
+## Extension Projects
+
+1. **[[Primate lentiviruses]]**
+2. **[[Small ruminant lentiviruses]]**
+3. **[[Feline lentiviruses]]**
+4. **[[Equine lentiviruses]]**
+5. **[[Endogenous lentiviruses]]**
