@@ -2,6 +2,8 @@ Endogenous retroviruses (ERVs) are retrovirus-derived DNA sequences that occur i
 
 ERVs provide a unique source of retrospective information about the long-term history and retroviruses and their hosts. ERVs derived from lentiviruses are very rare, and for decades they were assumed not to occur. However, as described [here](file:///Users/robertgifford/Desktop/LENTIVIRUS/website/html/highlights.html), whole genome sequencing of vertebrates in the 2000s led to the discovery of ERVs derived from lentiviruses in a variety of species. These discoveries allowed the timeline of lentivirus evolution to be reliably calibrated.
 
-Progress in characterising ERVs has been hampered by the challenges encountered attempting to analyse their fragmentary and degenerated sequences. This greatly complicates comparative genomic analysis. Lentivirus-GLUE aims to address these issues for lentiviral ERVs. it applies a set of programmatic principles for systematically organising and refining the ERV 'fossil record',
+Progress in characterising ERVs has been hampered by the challenges encountered attempting to analyse their fragmentary and degenerated sequences. This greatly complicates comparative genomic analysis. Lentivirus-GLUE aims to address these issues for lentiviral ERVs. it applies a set of programmatic principles for systematically organising and refining the ERV 'fossil record'.
 
-This page provides background information about the ERV component of Lentivirus-GLUE, and direct links to specific data items. 
+Until quite recently, lentiviruses were generally regarded as a ‘modern’ retroviral group. Approaches based on the application of a molecular clock suggested the possibility of relatively recent origins, with timeframes of a few hundred or thousand years being proposed for some subgroups. In the absence of reliable retrospective data, the possibility of the entire genus arising within a relatively recent timeframe (e.g. less than one million years) could not be dismissed. However, the identfiication of ERVs derived from lentiviruses has unequivocally demonstrated that lentiviruses have circulated in mammals for milliosn of years.
+
+
