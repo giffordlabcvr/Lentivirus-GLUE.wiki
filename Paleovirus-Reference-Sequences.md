@@ -7,7 +7,9 @@ For each lentiviral paleovirus species, we have defined a 'master' reference seq
 * Dermopteran endogenous lentivirus: ([DELV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//DELV-con.fna))
 * Springhare endogenous lentivirus: ([SpELV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//SpELV-con.fna))
 
-The paleovirus reference sequences represent the efforts of researchers to reconstruct, as closely as possible, the genomes of the ancestral lentiviruses that gave rise to ERV lineages. All reference sequences are linked to auxiliary data in [tabular format](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-refseqs-side-data.tsv).
+The paleovirus reference sequences represent the efforts of researchers to reconstruct, as closely as possible, the genomes of the ancestral lentiviruses that gave rise to ERV lineages.
+
+All reference sequences are linked to auxiliary data in [tabular format](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-refseqs-side-data.tsv).
 
 We defined the known locations of lentivirus genome features on paleovirus reference sequences (see [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)).
 
