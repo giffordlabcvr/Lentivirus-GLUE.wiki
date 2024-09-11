@@ -18,12 +18,3 @@ Lentivirus-GLUE offers a number of advantages for performing comparative sequenc
 6. **Alignment trees**.  
    GLUE allows linking of alignments constructed at distinct taxonomic levels via an **"alignment tree"** data structure. In the alignment tree, each alignment is constrained to a standard reference sequence, thus all multiple sequence alignments are linked to one another via a standardised coordinate system.
 
----
-
-Some examples of the ways in which this GLUE resource can be used include:
-
-1. To perform comparative genomic studies across the family _Lentivirus_, e.g. as part of an investigation of lentivirus diversity.
-
-2. To facilitate in-depth comparative investigations of any virus species or group within the family _Lentivirus_.
-
-3. As a source of systematically organised information about [**endogenous retroviruses (ERVs) derived from lentiviruses**](./website/html/paleoviruses.html).
