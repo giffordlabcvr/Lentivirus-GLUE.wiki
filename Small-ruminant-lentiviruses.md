@@ -18,32 +18,7 @@ It has subsequently become clear that each of these viruses occurs in both sheep
 - The disease can present in multiple organ systems, particularly the lungs, joints, mammary glands, and central nervous system, leading to different clinical manifestations depending on the host species.
 
 ## Clinical Signs:
-### SRLV-A (Ovine Maedi-Visna Virus) in Sheep:
-1. **Maedi (Ovine progressive pneumonia)**: 
-   - Chronic respiratory disease.
-   - Signs include progressive **dyspnea** (difficulty breathing), coughing, weight loss, and lethargy.
-   - Death often occurs due to respiratory failure after months or years of illness.
-
-2. **Visna (Neurological form)**: 
-   - Rare but severe neurological symptoms, including **hind limb weakness**, ataxia, and eventually paralysis.
-
-3. **Mastitis**: 
-   - Some infected sheep may develop **hard udder** (indurative mastitis), affecting milk production.
-
-### SRLV-B (Caprine Arthritis Encephalitis Virus) in Goats:
-1. **Arthritis**: 
-   - Most common clinical form, seen in adult goats.
-   - Chronic inflammation in the **joints**, especially the knees (carpal joints), leads to swelling, pain, and stiffness.
-   - Over time, the condition worsens, causing lameness.
-
-2. **Encephalitis**: 
-   - Occurs in kids (young goats) and manifests as **neurological symptoms** such as weakness, ataxia, paralysis, and occasionally death.
-
-3. **Mastitis**: 
-   - Infected does may develop **indurative mastitis**, leading to poor milk production.
-   
-4. **Pneumonia**: 
-   - Similar to MVV in sheep, CAEV can cause progressive **respiratory disease** in some cases.
+SRLV infection causes multi-system disease - typical symptoms include pneumonia, wasting, paralysis, polyarthritis, and mastitis. Disease manifestations can ultimately lead to organ failure and death. However, infection is usually only apparent following an incubation period of at least 3-4 years, and lifelong subclinical infections often occur. General susceptibility and specific disease symptoms are influenced by genetic factors and vary between small ruminant species and breeds.
 
 ## Diagnosis:
 - **Serological tests** such as ELISA or AGID (agar gel immunodiffusion) are the primary methods used to detect antibodies against SRLVs in sheep and goats.
