@@ -5,6 +5,11 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
+
+## Framework
+
+1. **[[About the GLUE Framework]]**
+
 ## Components
 
 1. **[[Database Schema Extensions]]**
