@@ -1,10 +1,14 @@
-Lentiviruses are complex retroviruses characterized by their slow replication cycle and chronic infection patterns. Unlike other retroviruses, lentiviruses can establish long-lasting infections and integrate their genetic material into the host's genome, leading to persistent and often progressive diseases. They are distinguished by their ability to infect non-dividing cells, such as neurons and macrophages, and to cause a range of chronic diseases in various hosts, including humans and animals. Lentiviruses are known for their high variability, complex interactions with the host immune system, and capacity for immune evasion, making them challenging to manage and treat. Human Immunodeficiency Virus (HIV), which causes Acquired Immunodeficiency Syndrome (AIDS), is one of the most well-known examples of a lentivirus. Other notable lentiviruses include Simian Immunodeficiency Virus (SIV), which infects non-human primates, and Feline Immunodeficiency Virus (FIV), which affects domestic cats.
+Lentiviruses are complex retroviruses that are distinguished by their ability to infect non-dividing cells, such as neurons and macrophages.
 
-Since the 1950s, a range of [lentiviruses](http://viralzone.expasy.org/all_by_species/264.html) that infect livestock have been characterized, including bovine immunodeficiency virus (BIV) in cattle, equine infectious anemia (EIAV) in horses, and 'small ruminant' lentiviruses (SRLVs) in goats and sheep.
+Lentiviruses cause a range of chronic diseases in various hosts, including humans and animals. They are known for their high variability, complex interactions with the host immune system, and capacity for immune evasion, making them challenging to manage and treat.
 
-Lentivirus-GLUE is a data resource designed to facilitate comparative analysis of lentivirus genomes. It was created using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) software environment.
+Human Immunodeficiency Virus (HIV), which causes Acquired Immunodeficiency Syndrome (AIDS), is one of the most well-known lentiviruses. Other notable lentiviruses include Simian Immunodeficiency Virus (SIV), which infects non-human primates, and Feline Immunodeficiency Virus (FIV), which affects domestic cats.
 
-GLUE provides an extensible platform for implementing computational genomic analysis of viruses in an **efficient, standardised, and reproducible** way.
+The **GLUE** software framework provides an extensible platform for implementing computational genomic analysis of viruses in an efficient, standardised and reproducible way. GLUE projects can not only incorporate all of the data items typically used in comparative genomic analysis (e.g. sequences, alignments, genome feature annotations) but can also represent the complex semantic links between these data items via a relational database. This 'poises' sequences and associated data for application in computational analysis, minimising the requirement for labour-intensive pre-processing of datasets. Furthermore, it provides an extensible platform for implementing computational genomic analysis of viruses in an **efficient, standardised, and reproducible** way.
 
-The GLUE software framework provides an extensible platform for implementing computational genomic analysis of viruses in an efficient, standardised and reproducible way. GLUE projects can not only incorporate all of the data items typically used in comparative genomic analysis (e.g. sequences, alignments, genome feature annotations) but can also represent the complex semantic links between these data items via a relational database. This 'poises' sequences and associated data for application in computational analysis, minimising the requirement for labour-intensive pre-processing of datasets.
+**Lentivirus-GLUE** is a data resource designed to facilitate comparative analysis of lentivirus genomes. It was created using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) software environment.
+
+
+
+
 
