@@ -1,6 +1,12 @@
 # Primate Lentiviruses
 
-Primate lentiviruses, which include **Simian Immunodeficiency Viruses (SIV)** and **Human Immunodeficiency Viruses (HIV-1 and HIV-2)**, belong to the broader family of retroviruses. These viruses are responsible for chronic immunodeficiency diseases in primates, including humans, and are closely related in structure and function.
+Primate lentiviruses, which include **Simian Immunodeficiency Viruses (SIV)** and **Human Immunodeficiency Viruses (HIV-1 and HIV-2)**,  are responsible for chronic immunodeficiency diseases in primates, including humans, and are closely related in structure and function.
+
+![HIV history images](./images/lentivirus-glue-header.png)
+
+> The pandemic HIV-1 M group is thought to have originated via zoonotic transfer from chimpanzees (left).  
+> HIV-1 infects human T-lymphocytes (middle) causing chronic, persistent infections.  
+> The development of combination antiretroviral therapy (right) has provided options for treatment of HIV infection. However, no practical cure exists and constant surveillance of antiretroviral drug resistance is required to preserve the effectiveness of current regimens, especially in resource-limited regions.
 
 ## Transmission:
 - Primate lentiviruses are primarily **blood-borne** and transmitted through:
