@@ -18,3 +18,7 @@ Lentivirus-GLUE offers a number of advantages for performing comparative sequenc
 6. **Alignment trees**.  
    GLUE allows linking of alignments constructed at distinct taxonomic levels via an **"alignment tree"** data structure. In the alignment tree, each alignment is constrained to a standard reference sequence, thus all multiple sequence alignments are linked to one another via a standardised coordinate system.
 
+GLUE projects are equally suited for carrying out exploratory work (e.g. using virus genome data to investigate structural and functional properties of viruses) as they are for implementing operational procedures (e.g. producing standardised reports in a public or animal health setting).
+
+Hosting of GLUE projects in an online version control system (e.g. GitHub) provides a mechanism for their stable, collaborative development, as shown below.
+
