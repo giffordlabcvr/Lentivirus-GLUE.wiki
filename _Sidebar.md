@@ -9,7 +9,7 @@
 ## Framework
 
 1. **[[The GLUE Framework]]**
-2. **[[Benefits]]**
+2. **[[Why Use GLUE?]]**
 
 ## Components
 
