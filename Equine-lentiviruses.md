@@ -1,4 +1,4 @@
-Equine Infectious Anemia (EIA), also known as "swamp fever," is a viral disease that affects horses, donkeys, and mules. It’s caused by the *Equine Infectious Anemia Virus* (EIAV), a lentivirus closely related to HIV but specific to equids. Beyond the fact that EIAV is a lentivirus, here are several important aspects of the disease:
+Equine Infectious Anemia (EIA), also known as "swamp fever," is a viral disease that affects horses, donkeys, and mules. It is caused by an equid-specific lentivirus called *Equine Infectious Anemia Virus* (EIAV). Important aspects of the disease are as follows:
 
 ## Transmission:
 - **Blood-borne transmission** is the most common mode of spread, typically via biting insects such as horseflies and deer flies. Mechanical transmission through contaminated needles, surgical instruments, or blood transfusions can also occur.
