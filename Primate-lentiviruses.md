@@ -1,5 +1,3 @@
-# Primate Lentiviruses
-
 Primate lentiviruses, which include **Simian Immunodeficiency Viruses (SIV)** and **Human Immunodeficiency Viruses (HIV-1 and HIV-2)**,  are responsible for chronic immunodeficiency diseases in primates, including humans, and are closely related in structure and function.
 
 ![HIV history images](./images/lentivirus-glue-header.png)
