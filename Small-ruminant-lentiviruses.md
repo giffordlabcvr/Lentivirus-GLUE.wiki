@@ -18,7 +18,7 @@ It has subsequently become clear that each of these viruses occurs in both sheep
 - The disease can present in multiple organ systems, particularly the lungs, joints, mammary glands, and central nervous system, leading to different clinical manifestations depending on the host species.
 
 ## Clinical Signs:
-### Maedi-Visna Virus (MVV) in Sheep:
+### SRLV-A (Ovine Maedi-Visna Virus) in Sheep:
 1. **Maedi (Ovine progressive pneumonia)**: 
    - Chronic respiratory disease.
    - Signs include progressive **dyspnea** (difficulty breathing), coughing, weight loss, and lethargy.
@@ -30,7 +30,7 @@ It has subsequently become clear that each of these viruses occurs in both sheep
 3. **Mastitis**: 
    - Some infected sheep may develop **hard udder** (indurative mastitis), affecting milk production.
 
-### Caprine Arthritis Encephalitis Virus (CAEV) in Goats:
+### SRLV-B (Caprine Arthritis Encephalitis Virus) in Goats:
 1. **Arthritis**: 
    - Most common clinical form, seen in adult goats.
    - Chronic inflammation in the **joints**, especially the knees (carpal joints), leads to swelling, pain, and stiffness.
