@@ -8,7 +8,7 @@
 
 ## Framework
 
-1. **[[About the GLUE Framework]]**
+1. **[[The GLUE Framework]]**
 
 ## Components
 
