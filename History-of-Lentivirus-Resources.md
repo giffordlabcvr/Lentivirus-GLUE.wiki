@@ -6,8 +6,3 @@ However, the success of the Los Alamos database has also highlighted the challen
 
 The Lentivirus-GLUE project is an effort to establish a version-controlled, community-supported resource for comparative genomic analysis of HIV-1 and other lentiviruses.
 
-![HIV history images](./images/lentivirus-glue-header.png)
-
-> The pandemic HIV-1 M group is thought to have originated via zoonotic transfer from chimpanzees (left).  
-> HIV-1 infects human T-lymphocytes (middle) causing chronic, persistent infections.  
-> The development of combination antiretroviral therapy (right) has provided options for treatment of HIV infection. However, no practical cure exists and constant surveillance of antiretroviral drug resistance is required to preserve the effectiveness of current regimens, especially in resource-limited regions.
