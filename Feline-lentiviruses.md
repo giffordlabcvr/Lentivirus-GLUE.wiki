@@ -2,7 +2,7 @@ Feline Immunodeficiency Virus (FIV) is a retrovirus and lentivirus that affects 
 
 ## Transmission:
 - **Bite wounds** are the most common mode of transmission, as the virus is primarily present in the saliva of infected cats. Fighting behavior, particularly among unneutered males, is a significant risk factor.
-- Unlike HIV, FIV is **not spread through casual contact**, such as grooming or shared food and water bowls.
+- FIV is **not spread through casual contact**, such as grooming or shared food and water bowls.
 - FIV can also be transmitted from an infected mother cat to her kittens, but this is less common and can occur either in utero or through nursing.
   
 ## Pathogenesis:
