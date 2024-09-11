@@ -1,6 +1,10 @@
 Small Ruminant Lentiviruses (SRLVs) are a group of retroviruses that affect sheep and goats, causing chronic, lifelong diseases that impact various organ systems. 
 
-The study of SRLVs played an important role in the discovery of an association between persistent viral infections and chronic progressive diseases. In the 1930s a wasting disease of sheep, called ‘maedi-visna’, emerged in Iceland. Sustained efforts to understand the cause of this disease ultimately led to the isolation of ‘ovine maedi-visna virus’ (OMVV) in the 1950s. A virus closely related to OMVV was isolated from a North American dairy goat in 1974 and named ‘caprine arthritis-encephalitis virus’ (CAEV). It has subsequently become clear that each of these viruses occurs in both sheep and goats and they are now considered to represent two distinct genotypes (A and B respectively) of a single virus species (SRLV). The A and B genotypes are widespread in sheep and goat populations and have been reported in countries throughout the world. Subsequently, additional, diverse genotypes (B3, C, E) have been identified that appear to have relatively restricted distributions in Europe and Western Asia 
+The study of SRLVs played an important role in the discovery of an association between persistent viral infections and chronic progressive diseases.
+
+In the 1930s a wasting disease of sheep, called ‘maedi-visna’, emerged in Iceland. Sustained efforts to understand the cause of this disease ultimately led to the isolation of ‘ovine maedi-visna virus’ (OMVV) in the 1950s. A virus closely related to OMVV was isolated from a North American dairy goat in 1974 and named ‘caprine arthritis-encephalitis virus’ (CAEV). 
+
+It has subsequently become clear that each of these viruses occurs in both sheep and goats and they are now considered to represent two distinct genotypes (A and B respectively) of a single virus species (SRLV). The A and B genotypes are widespread in sheep and goat populations and have been reported in countries throughout the world. Subsequently, additional, diverse genotypes (B3, C, E) have been identified that appear to have relatively restricted distributions in Europe and Western Asia 
 
 ## Transmission:
 - **Vertical transmission** (from mother to offspring) occurs mainly through ingestion of infected colostrum or milk.
