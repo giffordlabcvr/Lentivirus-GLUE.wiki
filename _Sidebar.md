@@ -12,6 +12,11 @@
 2. **[[Why Use GLUE?]]**
 3. **[[Example GLUE Resources]]**
 
+## Database Schema Extensions
+
+1. **[[Core Schema Extensions]]**
+2. **[[Paleovirus Schema Extensions]]**
+
 ## Components
 
 1. **[[Database Schema Extensions]]**
