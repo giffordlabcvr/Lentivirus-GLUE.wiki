@@ -35,13 +35,12 @@
 ## Paleovirus Project
 
 1. **[[Paleovirus Background]]**
-2. **[[Paleovirus Schema Extensions]]**
-3. **[[Paleovirus Sequences]]**
-4. **[[Paleovirus Reference Sequences]]**
-5. **[[Paleovirus Metadata]]**
-6. **[[Paleovirus MSAs]]**
-7. **[[Paleovirus Nomenclature]]**
-8. **[[Paleovirus Phylogenies]]**
-9. **[[Paleovirus Publications]]**
+2. **[[Paleovirus Sequences]]**
+3. **[[Paleovirus Reference Sequences]]**
+4. **[[Paleovirus Metadata]]**
+5. **[[Paleovirus MSAs]]**
+6. **[[Paleovirus Nomenclature]]**
+7. **[[Paleovirus Phylogenies]]**
+8. **[[Paleovirus Publications]]**
 
 
