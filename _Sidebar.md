@@ -19,11 +19,10 @@
 
 ## Components
 
-1. **[[Database Schema Extensions]]**
-2. **[[Genome Features]]**
-3. **[[Sequence Data]]**
-4. **[[Reference Sequences]]**
-5. **[[Multiple Sequence Alignments]]**
+1. **[[Genome Features]]**
+2. **[[Sequence Data]]**
+3. **[[Reference Sequences]]**
+4. **[[Multiple Sequence Alignments]]**
 
 ## Virus Extension Projects
 
