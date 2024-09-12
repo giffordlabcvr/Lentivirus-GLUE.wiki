@@ -14,8 +14,8 @@
 
 ## Database Schema Extensions
 
-1. **[[Core Project Schema]]**
-2. **[[Paleovirus Project Schema]]**
+1. **[[Core Project Extensions]]**
+2. **[[Paleovirus Schema Extensions]]**
 
 ## Components
 
