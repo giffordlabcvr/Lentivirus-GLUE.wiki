@@ -17,7 +17,7 @@
 1. **[[Core Project Extensions]]**
 2. **[[Paleovirus Schema Extensions]]**
 
-## Components
+## Core Components
 
 1. **[[Genome Features]]**
 2. **[[Sequence Data]]**
