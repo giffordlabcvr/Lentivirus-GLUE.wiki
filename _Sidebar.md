@@ -12,7 +12,7 @@
 2. **[[Why Use GLUE?]]**
 3. **[[Example GLUE Resources]]**
 
-## Core Components
+## Core Project
 
 1. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Extensions)**
 2. **[[Genome Features]]**
