@@ -33,13 +33,13 @@
 
 ## Paleovirus Project
 
-1. **[[Paleovirus Background]]**
-2. **[[Paleovirus Sequences]]**
-3. **[[Paleovirus Reference Sequences]]**
-4. **[[Paleovirus Metadata]]**
-5. **[[Paleovirus MSAs]]**
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Background)**
+2. **[Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Sequences)**
+3. **[Reference Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
+4. **[Metadata](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Metadata)**
+5. **[Alignments](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-MSAs)**
 6. **[[Paleovirus Nomenclature]]**
-7. **[[Paleovirus Phylogenies]]**
-8. **[[Paleovirus Publications]]**
+7. **[Phylogenies](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Phylogenies)**
+8. **[Publications](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Publications)**
 
 
