@@ -5,24 +5,22 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
-
 ## Framework
 
 1. **[[The GLUE Framework]]**
 2. **[[Why Use GLUE?]]**
 3. **[[Example GLUE Resources]]**
 
-## Database Schema Extensions
 
-1. **[[Core Project Extensions]]**
 2. **[[Paleovirus Schema Extensions]]**
 
 ## Core Components
 
-1. **[[Genome Features]]**
-2. **[[Sequence Data]]**
-3. **[[Reference Sequences]]**
-4. **[[Multiple Sequence Alignments]]**
+1. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Extensions)**
+2. **[[Genome Features]]**
+3. **[[Sequence Data]]**
+4. **[[Reference Sequences]]**
+5. **[[Multiple Sequence Alignments]]**
 
 ## Virus Extension Projects
 
