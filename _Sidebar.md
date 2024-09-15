@@ -5,14 +5,12 @@
 3. **[[Requirements]]**
 4. **[[Installation]]**
 
+
 ## Framework
 
 1. **[[The GLUE Framework]]**
 2. **[[Why Use GLUE?]]**
 3. **[[Example GLUE Resources]]**
-
-
-2. **[[Paleovirus Schema Extensions]]**
 
 ## Core Components
 
@@ -32,6 +30,7 @@
 ## Paleovirus Project
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Background)**
+2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Schema-Extensions)**
 2. **[Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Sequences)**
 3. **[Reference Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
 4. **[Metadata](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Metadata)**
