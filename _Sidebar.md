@@ -10,7 +10,6 @@
 
 1. **[[The GLUE Framework]]**
 2. **[[Why Use GLUE?]]**
-3. **[[Example GLUE Resources]]**
 
 ## Core Project
 
