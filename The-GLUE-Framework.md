@@ -1,4 +1,4 @@
-[**GLUE**](https://github.com/giffordlabcvr/gluetools) is an open, integrated software toolkit that provides functionality for storage and interpretation of sequence data. It supports the development of **“projects”** containing the data items required for comparative genomic analysis (e.g. sequences, multiple sequence alignments, genome feature annotations, and other sequence-associated data).
+[**GLUE**](https://github.com/giffordlabcvr/gluetools) is an open, integrated software toolkit that provides functionality for storage and interpretation of virus sequence data. It supports the development of **“projects”** containing the data items required for comparative genomic analysis (e.g. sequences, multiple sequence alignments, genome feature annotations, and other sequence-associated data).
 
 ![GLUE framework figure](./images/lentivirus-glue-project.jpg)
 
