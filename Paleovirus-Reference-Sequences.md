@@ -18,6 +18,6 @@ We defined the known locations of lentivirus genome features on paleovirus refer
 #### Annotated Consensus Reference Sequence PDFs
 
 * **Rabbit endogenous lentivirus K**: [RELIK](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/RELIK.pdf)
-
-
+* **Prosimian immunodeficiency virus 1**: [pSIV-1](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/pSIV1.pdf)
+* **Prosimian immunodeficiency virus 2**: [pSIV-2](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/pSIV2.pdf)
 
