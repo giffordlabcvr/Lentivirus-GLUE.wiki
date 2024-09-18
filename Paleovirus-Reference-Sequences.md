@@ -1,3 +1,5 @@
+#### Consensus Reference Sequences
+
 For each lentiviral paleovirus species, we have defined a 'master' reference sequence, as follows:
 
 * Rabbit endogenous lentivirus K: ([RELIK con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/RELIK-con.fna))
@@ -12,4 +14,10 @@ The paleovirus reference sequences represent the efforts of researchers to recon
 All reference sequences are linked to auxiliary data in [tabular format](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-refseqs-side-data.tsv).
 
 We defined the known locations of lentivirus genome features on paleovirus reference sequences (see [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)).
+
+#### Annotated Consensus Reference Sequence PDFs
+
+* **Rabbit endogenous lentivirus K**: [[./pdf/RELIK.pdf]]
+
+
 
