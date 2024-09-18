@@ -4,7 +4,7 @@ ERV sequences were recovered from whole genome sequence (WGS) assemblies via [da
 
 Sequence-associated data in tabular format can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-side-data.tsv).
 
-Nucleotide level data in FASTA format (individual files) can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/master/sources/fasta-digs-erv).
+Nucleotide level data in FASTA format (individual files) can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/master/sources/erv/fasta-digs-erv).
 
 The complete list of vertebrate genomes screened can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/vertebrate-genomes-screened.csv).
 
