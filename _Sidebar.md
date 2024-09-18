@@ -37,6 +37,4 @@
 6. **[Alignments](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-MSAs)**
 7. **[[Paleovirus Nomenclature]]**
 8. **[Phylogenies](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Phylogenies)**
-9. **[Publications](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Publications)**
-
 
