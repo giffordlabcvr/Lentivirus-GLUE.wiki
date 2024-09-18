@@ -17,7 +17,7 @@ We defined the known locations of lentivirus genome features on paleovirus refer
 
 #### Annotated Consensus Reference Sequence PDFs
 
-* **Rabbit endogenous lentivirus K**: [[./pdf/RELIK.pdf]]
+* **Rabbit endogenous lentivirus K**: [RELIK](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/RELIK.pdf)
 
 
 
