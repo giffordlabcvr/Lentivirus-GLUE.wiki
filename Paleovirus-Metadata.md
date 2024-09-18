@@ -8,7 +8,7 @@ Nucleotide level data in FASTA format (individual files) can be found [here](htt
 
 The complete list of vertebrate genomes screened can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/vertebrate-genomes-screened.csv).
 
-The set of lentivirus polypeptide sequences used as probes can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/lentivirus-probes.digs.faa).
+The set of lentivirus polypeptide sequences used as probes can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/digs/lentivirus-probes.faa).
 
 The final set of lentivirus and ERV polypeptide sequences used as references can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/lentivirus-references.digs.faa).
 
