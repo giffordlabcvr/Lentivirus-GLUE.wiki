@@ -1,4 +1,4 @@
-Welcome to the **Lentivirus-GLUE** wiki!
+Welcome to the **Lentivirus-GLUE** User Guide!
 
 ### Project Overview
 
