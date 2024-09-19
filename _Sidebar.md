@@ -6,11 +6,6 @@
 4. **[[Installation]]**
 
 
-## Framework
-
-1. **[[The GLUE Framework]]**
-2. **[[Why Use GLUE?]]**
-
 ## Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Overview)**
