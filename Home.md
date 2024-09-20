@@ -1,4 +1,4 @@
-Welcome to the **Lentivirus-GLUE** User Guide!
+Welcome to the **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE)** User Guide!
 
 ### Project Overview
 
