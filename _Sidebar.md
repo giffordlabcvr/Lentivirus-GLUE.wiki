@@ -1,5 +1,3 @@
-# User Guide Contents
-
 ## Overview & Installation
 
 1. **[User Guide Home](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)**
