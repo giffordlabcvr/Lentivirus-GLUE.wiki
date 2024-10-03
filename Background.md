@@ -41,3 +41,8 @@ Lentiviruses exhibit high genetic diversity due to their rapid mutation rates an
 ### 7\. **Probing Functional Genomics and Viral Gene Expression**
 
 Comparative genomic studies can extend to functional genomics by investigating how variations in lentiviral genes affect their expression and function during different stages of the viral life cycle. This includes analyzing the regulatory elements of viral promoters (e.g., the long terminal repeats or LTRs) to understand how lentiviruses control gene expression in different host cells, aiding in the design of therapeutic approaches that target these regulatory mechanisms.
+
+### 8\. **Paleovirology**
+
+Some lentivirus sequences have become integrated into the genomes of their host species over evolutionary timescales, forming endogenous retroviruses (ERVs). Comparative genomics helps in identifying and studying these ancient viral remnants, providing insights into the long-term interactions between lentiviruses and their hosts. This research can also shed light on the co-evolution of lentiviruses and host immune systems, contributing to our understanding of viral persistence and adaptation.
+ 
