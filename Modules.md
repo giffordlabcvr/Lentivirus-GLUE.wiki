@@ -1,5 +1,6 @@
-Contents
--------------
+### Contents
+
+* * * * *
 
 - [What are modules?](#what-are-modules)
 - [Creating, querying and deleting modules](#creating-querying-and-deleting-modules)
