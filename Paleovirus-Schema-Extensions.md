@@ -1,5 +1,3 @@
-## Overview
-
 **Lentivirus-GLUE-ERV** extends Lentivirus-GLUE's schema with custom tables for capturing ERV-specific data.
 
 These are defined in **[this project build file](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/glue/build/erv/lentiErvSchemaExtensions.glue)**.
