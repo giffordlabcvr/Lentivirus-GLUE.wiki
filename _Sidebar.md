@@ -31,6 +31,6 @@
 4. **[Reference Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
 5. **[Metadata](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Metadata)**
 6. **[Alignments](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-MSAs)**
-7. **[[Paleovirus Nomenclature]]**
+7. **[Nomenclature](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Nomenclature)**
 
 
