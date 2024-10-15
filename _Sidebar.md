@@ -16,7 +16,7 @@
 5. **[[Scripting Layer]]**
 
 
-## Core Project
+## Lentivirus Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Extensions)**
@@ -24,7 +24,7 @@
 4. **[[Reference Sequences]]**
 5. **[[Multiple Sequence Alignments]]**
 
-## Virus Extension Projects
+## Extension Projects
 
 1. **[[Primate lentiviruses]]**
 2. **[[Small ruminant lentiviruses]]**
