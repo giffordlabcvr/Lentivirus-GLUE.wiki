@@ -1,12 +1,12 @@
 Welcome to the **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE)** User Guide!
 
-### Project Overview
+## Project Overview
 
 **Lentivirus-GLUE** is a specialized resource designed to support the  support comparative genomic and evolutionary analysis of lentiviruses, developed using the [GLUE](http://glue-tools.cvr.gla.ac.uk/) framework. Lentiviruses are complex retroviruses that cause chronic diseases in humans and animals, with HIV being the most well-known example. Their high variability and ability to evade the immune system make them particularly challenging to manage and treat.
 
 This resource leverages the GLUE software framework, providing an efficient, standardized platform for analyzing viral genomes. By integrating sequences, annotations, and relational data into a comprehensive, extensible system, Lentivirus-GLUE facilitates advanced computational analysis, reducing the need for manual data handling and enabling researchers to focus on scientific discovery.
 
-### Key Features
+## Key Features
 
 1. **Comprehensive Genomic Database**: Lentivirus-GLUE integrates data from all known lentivirus sequences, providing a robust foundation for comparative genomics research.
 2. **Standardized Data Formats**: All genomic data, including sequences, alignments, and annotations, are standardized, ensuring consistency and interoperability across analyses.
@@ -15,7 +15,7 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 5. **Extensible Platform**: The resource is highly extensible, allowing users to add their own data, annotations, and custom analysis tools, seamlessly integrating them into the core system.
 6. **Reproducible Workflows** Designed to ensure reproducibility, Lentivirus-GLUE enables users to save and share their analyses, allowing for collaboration and transparent research practices.
 
-### Getting Started
+## Getting Started
 
 To begin using Lentivirus-GLUE for comparative genomic analysis, follow these steps:
 
@@ -25,4 +25,4 @@ To begin using Lentivirus-GLUE for comparative genomic analysis, follow these st
 
 
 
-
+* * * * *
