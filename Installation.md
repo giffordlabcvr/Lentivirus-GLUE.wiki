@@ -16,3 +16,5 @@ GLUE> run file buildCoreProject.glue
 ```
 
 This will build the base or 'core' project, which contains a minimal set of feature definitions, clade categories, reference sequences, and alignments.
+
+* * * * *
