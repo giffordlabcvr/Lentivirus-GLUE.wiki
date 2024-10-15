@@ -4,7 +4,7 @@
 2. **[[Background]]**
 3. **[[Requirements]]**
 4. **[[Installation]]**
-5. **[[Usage Overview]]**
+5. **[Usage](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Usage-Overview)***
 
 
 ## GLUE Concepts
