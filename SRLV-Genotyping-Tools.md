@@ -1,6 +1,6 @@
 ## Overview
 
-Lentivirus-GLUE provides modules for performing maximum likelihood-based clade assignment.
+Lentivirus-GLUE provides functionality for genotyping SRLV sequences using maximum likelihood-based clade assignment.
 
 Classification is based on genotypes and subtypes defined through phylogenetic analysis of full-length genome sequences.
 
