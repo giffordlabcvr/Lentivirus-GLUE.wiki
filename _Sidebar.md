@@ -30,6 +30,7 @@
 
 ## SRLV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Background)**
+2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
 
 ## Other Extension Projects
 
