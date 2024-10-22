@@ -27,11 +27,13 @@
 ## Primate Extension Project
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Lentiviruses)**
+2. **[](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/HIV-Database-Context)**
 
 ## SRLV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
-3. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
+3. **[Development Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Development-Background)**
+
 ## Other Extension Projects
 
 1. **[[Feline lentiviruses]]**
