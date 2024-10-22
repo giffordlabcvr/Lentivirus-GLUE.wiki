@@ -24,14 +24,20 @@
 4. **[[Reference Sequences]]**
 5. **[[Multiple Sequence Alignments]]**
 
-## Extension Projects
+## Primate Extension Project
 
-1. **[[Primate lentiviruses]]**
-2. **[[Small ruminant lentiviruses]]**
-3. **[[Feline lentiviruses]]**
-4. **[[Equine lentiviruses]]**
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Lentiviruses)**
 
-## Paleovirus Project
+## SRLV Extension Project
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Background)**
+
+## Other Extension Project
+
+1. **[[Feline lentiviruses]]**
+2. **[[Equine lentiviruses]]**
+3. **[[Bovine lentiviruses]]**
+
+## ERV Project
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Lentivirus-GLUE-ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Schema-Extensions)**
