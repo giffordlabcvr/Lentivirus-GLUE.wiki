@@ -31,7 +31,7 @@
 ## SRLV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
-
+3. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
 ## Other Extension Projects
 
 1. **[[Feline lentiviruses]]**
