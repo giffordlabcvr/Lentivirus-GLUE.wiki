@@ -1,6 +1,6 @@
 ## Overview
 
-Lentivirus-GLUE provides functionality for genotyping SRLV sequences using maximum likelihood-based clade assignment.
+Lentivirus-GLUE provides functionality for genotyping SRLV sequences using **maximum likelihood**. Genotyping can be performed on SRLV genome-length or subgenomic regions. Any genomic region can be genotyped using the approach implemented in SRLV-GLUE.
 
 Classification is based on genotypes and subtypes defined through phylogenetic analysis of full-length genome sequences.
 
