@@ -2,7 +2,7 @@
 
 ### Extension reference sequences 
 
-The project incorporates a set of genome-length reference sequences, described [here](#).
+The project incorporates a set of genome-length reference sequences, described [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
 
 
 
