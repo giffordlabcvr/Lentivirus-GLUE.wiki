@@ -45,7 +45,5 @@ SRLV infection causes multi-system disease - typical symptoms include pneumonia,
 
 ## Management of Infected Animals:
 - There is **no cure**, so managing infected flocks and herds focuses on preventing further spread and reducing clinical symptoms.
-- Infected animals should be **isolated or culled** to prevent transmission.
-- **Supportive care**, such as treating secondary infections, maintaining good nutrition, and minimizing stress, can improve the quality of life for infected animals.
 
 * * * * *
