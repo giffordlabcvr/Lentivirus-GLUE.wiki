@@ -17,13 +17,18 @@ In GLUE, the MLCA process is implemented using the **`maxLikelihoodGenotyper`** 
 The genotyping process in Lentivirus-GLUE can be executed through the command-line interface. Below is an example of using the MLCA genotyping module:
 
 ```
-To do
+Mode path: /project/lentivirus
+GLUE> module srlvMaxLikelihoodGenotyper genotype sequence -w "sequenceID = 'HM449618'"
 ```
 
 This command processes the sequences in the specified FASTA file and outputs the assigned genotype and subtype clades for each sequence:
 
 ```
-To do
++============================+====================+===================+
+|         queryName          | genotypeFinalClade | subtypeFinalClade |
++============================+====================+===================+
+| ncbi-nuccore-srlv/HM449618 | AL_TREE_SRLV_A     | AL_TREE_SRLV_A8   |
++============================+====================+===================+
 ```
 
 ### The MLCA Algorithm
