@@ -31,8 +31,9 @@
 
 ## SRLV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Background)**
-2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
-3. **[SRLV Origins Hypothesis](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Origins-Hypothesis)**
+2. **[Development Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background)**
+3. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
+4. **[Genotyping Tools Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
 
 ## Other Extension Projects
 
