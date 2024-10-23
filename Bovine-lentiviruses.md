@@ -2,7 +2,7 @@
 
 Two species of lentivirus that infect bovine species have been described: **Bovine Immunodeficiency Virus (BIV)** and **Jembrana Virus (JV)**.
 
-<img src="images/cattle.png"/>
+![GLUE Core Schema](./images/cattle.png)
 
 
 ### Bovine Immunodeficiency Virus (BIV):
