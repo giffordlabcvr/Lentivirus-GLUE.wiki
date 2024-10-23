@@ -1,8 +1,8 @@
 ## Overview
 
-Lentivirus-GLUE provides functionality for genotyping SRLV sequences using **maximum likelihood**. Genotyping can be performed on SRLV genome-length or subgenomic regions. Any genomic region can be genotyped using the approach implemented in SRLV-GLUE.
+The SRLV extension of Lentivirus-GLUE provides functionality for genotyping SRLV sequences via **maximum likelihood**. Genotyping can be performed on any sequence of adequate length (typically >300 nucleotides are required for confident assignment). Any genomic region can be genotyped using the approach implemented in SRLV-GLUE.
 
-Classification is based on genotypes and subtypes defined through phylogenetic analysis of full-length genome sequences.
+Classification is based on maximum likelihood clade assignment (MLCA) as implemented in GLUE. Sequences are classified into genotypes and subtypes defined via phylogenetic analysis of full-length reference genome sequences.
 
 ## Maximum Likelihood Clade Assignment (MLCA) in Lentivirus-GLUE
 
