@@ -1,4 +1,4 @@
-#### Consensus Reference Sequences
+### Consensus Reference Sequences
 
 For each lentiviral paleovirus species, we have defined a 'master' reference sequence, as follows:
 
@@ -15,7 +15,7 @@ All reference sequences are linked to auxiliary data in [tabular format](https:/
 
 We defined the known locations of lentivirus genome features on paleovirus reference sequences (see [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)).
 
-#### Annotated Consensus Reference Sequence PDFs
+### Annotated Consensus Reference Sequence PDFs
 
 * Rabbit endogenous lentivirus K: [RELIK](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/RELIK.pdf)
 * Prosimian immunodeficiency virus 1: [pSIV-1](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/pSIV1.pdf)
