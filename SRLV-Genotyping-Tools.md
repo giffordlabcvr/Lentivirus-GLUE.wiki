@@ -8,7 +8,7 @@ Classification is based on genotypes and subtypes defined through phylogenetic a
 
 Lentivirus-GLUE employs a robust genotyping method called **Maximum Likelihood Clade Assignment (MLCA)** to assign SRLV sequences to genotypes and lineages.
 
-MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the highly optimized RAxML software. RAxML typically generates complete phylogenetic trees from multiple sequence alignments, but EPA allows for efficient clade assignment by placing new sequences onto an existing reference tree without recalculating the entire phylogeny. This efficiency makes EPA well-suited for virus sequence clade assignment, forming the foundation of the MLCA method integrated into GLUE.
+MLCA is based on the Evolutionary Placement Algorithm (EPA), a feature of the highly optimized [RAxML](https://cme.h-its.org/exelixis/web/software/raxml/) software. RAxML typically generates complete phylogenetic trees from multiple sequence alignments, but EPA allows for efficient clade assignment by placing new sequences onto an existing reference tree without recalculating the entire phylogeny. This efficiency makes EPA well-suited for virus sequence clade assignment, forming the foundation of the MLCA method integrated into GLUE.
 
 In GLUE, the MLCA process is implemented using the **`maxLikelihoodGenotyper`** and **`maxLikelihoodPlacer`** modules.
 
