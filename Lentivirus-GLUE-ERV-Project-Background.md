@@ -1,6 +1,9 @@
 The **Lentivirus-GLUE-ERV** project is an extension to **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** that incorporates data from **endogenous retroviruses (ERVs)**.
 
+<br>
+
 ![Diversity of Lentivirus ERVs](./images/lenti-paleo-tree.png).
+> **Phylogenetic relationships within the Lentivirus genus**. Maximum likelihood phylogeny showing reconstructed evolutionary relationships between all known lentivirus species, including the extinct species represented by endogenous lentiviruses. Brackets to the left indicate proposed subgroupings within genus Lentivirus. Coloured circles adjacent virus taxa labels indicate the ecological characteristics of the associated host species (grassland-dwelling or arboreal) as shown in the key top right. The scale bar shows evolutionary distance in substitutions per site. Asterisks indicate nodes with bootstrap support > 70% (1000 replicates). Arrows indicate genome evolution events as follows (1) acquisition of tat, rev and vif genes (putatively); (2) loss of dUTPase; (3) partial loss of dUTPase. Abbreviations: FIV = Feline immunodeficiency virus; SRLV = small ruminant lentivirus; BIV = Bovine immunodeficiency virus; RELIK = Rabbit endogenous lentivirus type K; EIAV = equine infectious anaemia virus; MELV = Mustelidae endogenous lentivirus; SIV = Simian immunodeficiency virus; PSIV = Prosimian immunodeficiency virus; DELV = Dermopteran endogenous lentivirus; SpELV = springhare endogenous lentivirus
 
 ERVs are retrovirus-derived DNA sequences that occur in the germline genomes of host species. ERVs arise when retroviruses infect germline cells (i.e. spermatozoa, eggs, or early embryonic cells) so that integrated retrovirus DNA is vertically inherited as a novel host allele.
 
