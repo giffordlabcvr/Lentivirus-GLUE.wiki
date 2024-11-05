@@ -16,7 +16,7 @@ This hypothesis has implications for the origins of SRLV-A in Europe because it 
 
 Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE supports not only the investigation of origins hypotheses, such as the emergence of SRLV-A and SRLV-B in association with distinct breeds, but also a broad range of diversity-focused studies. 
 
-## Implementation of MLCA Genotyping
+## Implementation of MLCA Genotyping for SRLVs
 
 In SRLV research, robust genotyping tools are essential for tracking viral evolution, understanding geographic and host-specific distribution, and supporting disease control efforts. Accurate genotyping enables researchers and veterinarians to classify SRLVs into distinct lineages, facilitating monitoring of specific strains within and between populations. Such tools are critical for assessing how SRLV genotypes relate to disease severity, transmission dynamics, and host adaptations.
 
@@ -29,6 +29,6 @@ Please note that genotyping is currently limited to lineages with at least one g
 -   **Genotype C**
 -   **Genotype E**: E1, E2
 
-This genotyping tool was developed by repurposing the SRLV sequence dataset initially collected to investigate viral origins and emergence (see above). This reflects GLUE's foundational premise: genomics datasets can be shared and reused across distinct analytical contexts, maximizing the utility of genomics data and supporting comprehensive investigations into SRLV diversity and evolution.
+The SRLV genotyping tool was developed by repurposing an SRLV sequence dataset initially collected to investigate viral origins and emergence (see above). This reflects GLUE's foundational premise: genomics datasets can be shared and reused across distinct analytical contexts, maximizing the utility of genomics data and supporting comprehensive investigations into SRLV diversity and evolution.
 
 * * * * *
