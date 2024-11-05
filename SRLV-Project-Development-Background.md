@@ -14,6 +14,7 @@ Notably, the rare 'C' lineage of SRLV, which is only known to occur in 'primitiv
 
 This hypothesis has implications for the origins of SRLV-A in Europe because it is well documented that the emergence of SRLV-A associated disease in Europe coincides with the introduction of 'fat-tailed' sheep breeds. The Gifford Lab had the opportunity to sample SRLVs in the Levant region, to further explore this idea, but these data were inconclusive as regards the ancient origins of the SRLV genotypes. Further sampling in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity.
 
+Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE supports not only the investigation of origins hypotheses, such as the emergence of SRLV-A and SRLV-B in association with distinct breeds, but also a broad range of diversity-focused studies. 
 
 ## Implementation of MLCA genotyping.
 
