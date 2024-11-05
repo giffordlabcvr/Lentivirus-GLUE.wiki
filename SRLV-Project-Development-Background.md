@@ -18,7 +18,7 @@ In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant regio
 
 <img src="./images/srlvs-lebanon-small.png">
 
-> Gifford Lab members sampling SRLVs in Lebanon in 2012
+> Gifford Lab sampling SRLVs in Lebanon in 2012
 
 
 
