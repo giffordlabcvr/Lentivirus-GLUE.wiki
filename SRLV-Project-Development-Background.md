@@ -1,6 +1,6 @@
 ## Small Ruminant Lentiviruses 
 
-<img src="md/srlvs-header.png" align="right" alt="" width="280"/>
+<img src="images/srlvs-header.png" align="right" alt="" width="280"/>
 
 Small ruminant lentiviruses (SRLVs) are a group of viruses that infect sheep and goats, leading to chronic, lifelong diseases affecting multiple organ systems. These infections primarily spread through vertical transmission from mother to offspring via colostrum or milk, though horizontal transmission can also occur through close contact, respiratory secretions, or shared equipment—particularly in crowded conditions.
 
