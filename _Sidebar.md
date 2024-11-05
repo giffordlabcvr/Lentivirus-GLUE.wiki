@@ -29,10 +29,9 @@
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Development-Background)**
 
 ## SRLV Extension Project
-1. **[Small Ruminant Lentiviruses](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Small-Ruminant-Lentiviruses)**
-2. **[Project Context & History](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background)**
-3. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
-4. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background)**
+2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
+3. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
 
 ## Other Extension Projects
 
