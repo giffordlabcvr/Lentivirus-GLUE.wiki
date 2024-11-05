@@ -22,7 +22,7 @@ In SRLV research, robust genotyping tools are essential for tracking viral evolu
 
 To address this need, the GLUE framework facilitated the development of a genotyping tool based on Maximum Likelihood Clade Assignment (MLCA). This method efficiently assigns SRLV sequences to predefined genotypes using evolutionary placement. MLCA employs the Evolutionary Placement Algorithm (EPA) within RAxML to place new sequences onto a reference phylogenetic tree, enabling accurate clade assignments without recalculating the entire tree. This approach allows for rapid classification of SRLV sequences into established genotypes, enhancing the study of viral diversity and lineage tracking across regions and host populations.
 
-Please note that genotyping is currently limited to lineages with at least one genome-length representative and those that form robust, monophyletic clades in phylogenies reconstructed from genome-length alignments. These lineages include:
+Please note that genotyping is currently limited to lineages with at least one genome-length representative and those that form robust, monophyletic clades in [phylogenies](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/trees/internal/srlvReferencePhylogenyMidpointRerooted.tree.pdf) reconstructed from genome-length alignments. These lineages include:
 
 -   **Genotype A**: A0, A1, A3, A4, A8, A18
 -   **Genotype B**: B1, B2, B3
