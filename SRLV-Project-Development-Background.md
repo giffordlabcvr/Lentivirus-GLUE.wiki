@@ -12,7 +12,11 @@ The SRLV extension layer of **Lentivirus-GLUE** was initially constructed as par
 
 Notably, SRLV-C, which is only known to occur in primitive sheep breeds in North Western Europe, is B-like, grouping basally with respect to all other B-like lineages. This suggests SRLV-C might reflect the descendants of progenitor strains that were introduced to Europe during the early spread of agropastoralism. The overall relationship between SRLV diversity and geographic regions is complex, having likely been shaped by recent as well as historical factors. For example, one clade B subtype, SRLV-B3, exhibits an association with the Middle East, and may reflect secondary radiation of B-like lineages into Asia.  Notably, subtype B1  is quite prevalent in Eastern Asia, but this seems likely to reflect recent livestock trade. Taking these nuances into account, the distribution and diversity of SRLVs can be explained by an ancient A-B split that occurred relatively soon after domestication, perhaps in line with the split between 'fat-tailed' and 'thin-tailed' sheep.
 
-This hypothesis has implications for the origins of SRLV-A in Europe because it is well documented that the emergence of SRLV-A associated disease in Europe coincides with the introduction of 'fat-tailed' sheep breeds. in 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region, to further explore this idea, but these data were inconclusive with regards to the ancient origins of the SRLV genotypes. Further sampling in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity.
+This hypothesis has implications for the origins of SRLV-A in Europe, Africa, and North America because it is well documented that the emergence of SRLV-A associated disease in these areas occurs after the introduction of 'fat-tailed' sheep breeds. 
+
+
+
+In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region, to further explore this idea, but these data were inconclusive with regards to the ancient origins of the SRLV genotypes. Further sampling in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity.
 
 Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE supports not only the investigation of origins hypotheses, such as the emergence of SRLV-A and SRLV-B in association with distinct breeds, but also a broad range of diversity-focused studies. 
 
