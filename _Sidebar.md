@@ -26,8 +26,7 @@
 
 ## Primate Extension Project
 
-1. **[Primate Lentiviruses](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Lentiviruses)**
-2. **[Project Context & History](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Development-Background)**
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Development-Background)**
 
 ## SRLV Extension Project
 1. **[Small Ruminant Lentiviruses](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Small-Ruminant-Lentiviruses)**
