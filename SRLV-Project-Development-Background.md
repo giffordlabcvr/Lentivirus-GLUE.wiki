@@ -16,7 +16,7 @@ This hypothesis has implications for the origins of SRLV-A in Europe, Africa, an
 
 <img src="./images/srlvs-lebanon-small.png">
 
-In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region, to further explore this idea, but these data were inconclusive with regards to the ancient origins of the SRLV genotypes. Further sampling in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity.
+> In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region, to further explore this idea, but these data were inconclusive with regards to the ancient origins of the SRLV genotypes. Further sampling in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity.
 
 Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE supports not only the investigation of origins hypotheses, such as the emergence of SRLV-A and SRLV-B in association with distinct breeds, but also a broad range of diversity-focused studies. 
 
