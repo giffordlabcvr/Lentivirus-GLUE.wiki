@@ -1,8 +1,8 @@
 ## Genome Length Reference Sequences 
 
-The project incorporates a set of genome-length reference sequences, described [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
+The SRLV extension layer incorporates a set of genome-length SRLV reference sequences, described [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
 
-The phylogenetic relationships of these reference isolates were reconstructed using a maximum likelihood as implemented in RAXML. 
+To generate a revference phylogeny, phylogenetic relationships of these reference isolates were reconstructed using a maximum likelihood as implemented in RAXML. 
 
 A **[pdf file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/trees/internal/srlvReferencePhylogenyMidpointRerooted.tree.pdf)** of the annotated phylogeny is included in this repo.
 
