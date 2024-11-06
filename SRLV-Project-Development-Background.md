@@ -18,6 +18,8 @@ This hypothesis has implications for the origins of SRLV-A in Europe, Africa, an
 
 >**Karakul sheep** are a fat-tailed breed indigenous to Central Asia. In the early 20th century, limited exports of karakul to Europe, South-Western Africa (middle) and North America (bottom right) occurred, driven by demand for the distinctive karakul pelts (middle right). In the 1950s, the emergence of 'maedi-visna' in Icelandic sheep (top right) was linked to the import of karakul rams from Germany.
 
+<br>
+
 In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region, to further explore this idea, but these data were inconclusive with regards to the ancient origins of the SRLV genotypes. Richer sampling of SRLV diversity in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity. Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE can support further investigation of SRLV origins hypotheses. 
 
 <img src="./images/srlvs-lebanon-small.png">
