@@ -1,10 +1,11 @@
-## Genome Length Reference Sequences 
+Genome-Length Reference Sequences
+---------------------------------
 
-The SRLV extension layer incorporates a set of genome-length SRLV reference sequences obtained from NCBI Nucleotide, in a source called 'ncbi-refseqs-srlv'.
+The SRLV extension layer includes a set of genome-length SRLV reference sequences from NCBI Nucleotide, in a source called "ncbi-refseqs-srlv."
 
-The isolate and sequence data associated with these sequences can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
+Details for each isolate and sequence can be found in the accompanying [data file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
 
-To generate a reference phylogeny, phylogenetic relationships of these reference isolates were reconstructed using a maximum likelihood as implemented in RAXML. A **[pdf file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/trees/internal/srlvReferencePhylogenyMidpointRerooted.tree.pdf)** of the annotated phylogeny is included in this repo.
+A reference phylogeny was generated using maximum likelihood phylogenetic reconstruction, implemented in RAXML. An annotated phylogeny **[PDF](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/trees/internal/srlvReferencePhylogenyMidpointRerooted.tree.pdf)** is provided in this repository.
 
 The reference phylogeny defines the following genotypes and subtypes:
 
@@ -13,14 +14,32 @@ The reference phylogeny defines the following genotypes and subtypes:
 -   **Genotype C**
 -   **Genotype E**: E1, E2
 
-The SRLV extension layer incorporates all published SRLV sequence data linked to associated metadata, including information that is sequence-associated (length, publication date); taxonomic (viral genotype, subtype); and isolate-associated (isolation host species, date and location of sampling, isolation source).
+Additionally, this SRLV extension layer includes comprehensive metadata linked to each SRLV sequence. Metadata categories include:
 
-## Nuccore Sequences 
-
-This extension contains a regularly updated, comprehensive set of SRLV sequences downloaded from NCBI Nucleotide (GenBank), in a source called 'ncbi-nuccore-srlv'. This set excludes the genome length references described above.
-
-These sequences are linked to cleaned, standardised [metadata](#).
-
-Metadata are extracted from GenBank XML and standardised using GLUE's `GenbankXmlPopulator` module. However, in some cases isolate data are missing from GenBank entries. For many of these cases, we have obtained the values of missing data fields (as part of our SRLV origins investigation) and these missing values are 'patched in' to the Lentivirus-GLUE database when SRLV extension layer  is constructed, using GLUE's `textFilePopulator` module. The configuration of this bespoke data importer module is contained within this extension, and can be viewed [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/modules/build/extension/srlv/sideDataImporterSrlv.xml).
+-   Sequence information (length, publication date)
+-   Taxonomic data (genotype, subtype)
+-   Isolate data (host species, sampling date, location, isolation source)
 
 * * * * *
+
+Nuccore Sequences
+-----------------
+
+This extension contains a regularly updated set of SRLV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-nuccore-srlv." This set excludes the genome-length references listed above.
+
+These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module. In cases where isolate data are missing from GenBank entries, we have supplemented these fields with values obtained through our SRLV origins investigation. Missing data are added to the Lentivirus-GLUE database using GLUE's `textFilePopulator` module, configured in this [XML file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/modules/build/extension/srlv/sideDataImporterSrlv.xml).
+
+Previously calculated genotypes for all nuccore sequences are also imported into this extension from a tabular [file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-mlca-results.tsv).
+
+* * * * *
+
+Alignment Tree
+--------------
+
+This extension layer establishes a dedicated alignment tree, rooted on bovine viruses, complementing the genus-level alignment tree created during the Lentivirus-GLUE build.
+
+The alignment tree defines three clade categories:
+
+1.  **Subgenus**: Ovine-Caprine
+2.  **Genotype**: Follows established nomenclature, with Genotype C grouped as a subtype within the broader B-like clade. This grouping aligns with the rooted SRLV phylogeny.
+3.  **Subtype**: Defined only for subtypes established by the complete genome phylogeny. Sequences without subtype assignments may represent unique lineages for which genome-length sequences are unavailable.
