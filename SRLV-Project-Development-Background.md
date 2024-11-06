@@ -20,7 +20,7 @@ Notably, SRLV-C, which is only known to occur in primitive sheep breeds in North
 
 The overall relationship between SRLV diversity and geographic regions is complex, having likely been shaped by recent as well as historical factors. For example, one clade B subtype, SRLV-B3, exhibits an association with the Middle East, and may reflect secondary radiation of B-like lineages into Asia.  Notably, subtype B1  is quite prevalent in Eastern Asia, but this seems likely to reflect recent livestock trade. Taking these nuances into account, the global distribution and diversity of SRLVs is consistent with an ancient A-B split, possibly corresponding to the divergence of 'fat-tailed' and 'thin-tailed' sheep breeds in Eurasia. Distributions established via international livestock trade from ~1950 onwards, overlay this ancient split.
 
-This hypothesis has implications for the origins of SRLV-A in Europe, Africa, and North America because it is well documented that the emergence of SRLV-A associated disease in these areas occurs after the introduction of 'fat-tailed' sheep breeds. 
+This hypothesis has implications for the origins of SRLV-A in Europe, Africa, and North America because it is well documented that the emergence of SRLV-A associated disease in these areas occured after (and sometimes in direct association with) the introduction of 'fat-tailed' sheep breeds. 
 
 <img src="./images/karakul.png">
 
