@@ -14,6 +14,10 @@ The SRLV extension layer of **Lentivirus-GLUE** was initially constructed as par
 
 Notably, SRLV-C, which is only known to occur in primitive sheep breeds in North Western Europe, is B-like, grouping basally with respect to all other B-like lineages. This suggests SRLV-C might reflect the descendants of progenitor strains that were introduced to Europe during the early spread of agropastoralism.
 
+<img src="./images/primitive-sheep.png">
+
+> The first sheep breeds were raised primarily for meat, rather than wool or milk. Remnant populations of these primitive sheep breeds are found around the North-Western periphery of Europe. They include Spælsau (Old Norwegian Short Tail Landrace), the Soay sheep of the St Kilda archipelago, as well as the Rothesay sheep, famed for their unusual seaweed diet.
+
 The overall relationship between SRLV diversity and geographic regions is complex, having likely been shaped by recent as well as historical factors. For example, one clade B subtype, SRLV-B3, exhibits an association with the Middle East, and may reflect secondary radiation of B-like lineages into Asia.  Notably, subtype B1  is quite prevalent in Eastern Asia, but this seems likely to reflect recent livestock trade. Taking these nuances into account, global diversity of SRLVs can be explained by an ancient A-B split, possibly corresponding to the divergence of 'fat-tailed' and 'thin-tailed' sheep breeds in Eurasia. Biogeographic patterns established via international livestock trade from ~1950 onwards, overlay this initial split.
 
 This hypothesis has implications for the origins of SRLV-A in Europe, Africa, and North America because it is well documented that the emergence of SRLV-A associated disease in these areas occurs after the introduction of 'fat-tailed' sheep breeds. 
