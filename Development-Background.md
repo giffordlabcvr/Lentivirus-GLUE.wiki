@@ -2,4 +2,4 @@
 
 ## Development of the Primate Extension
 
-<img src="./images/msa-tree.png">
+<img src="./images/hiv-siv-tree.png">
