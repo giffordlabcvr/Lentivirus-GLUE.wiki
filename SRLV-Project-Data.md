@@ -4,9 +4,14 @@ The SRLV extension layer incorporates a set of genome-length SRLV reference sequ
 
 The isolate and sequence data associated with these sequences can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
 
-To generate a revference phylogeny, phylogenetic relationships of these reference isolates were reconstructed using a maximum likelihood as implemented in RAXML. 
+To generate a reference phylogeny, phylogenetic relationships of these reference isolates were reconstructed using a maximum likelihood as implemented in RAXML. A **[pdf file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/trees/internal/srlvReferencePhylogenyMidpointRerooted.tree.pdf)** of the annotated phylogeny is included in this repo.
 
-A **[pdf file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/trees/internal/srlvReferencePhylogenyMidpointRerooted.tree.pdf)** of the annotated phylogeny is included in this repo.
+The reference phylogeny defines the following genotypes and subtypes:
+
+-   **Genotype A**: A0, A1, A3, A4, A8, A18
+-   **Genotype B**: B1, B2, B3
+-   **Genotype C**
+-   **Genotype E**: E1, E2
 
 The SRLV extension layer incorporates all published SRLV sequence data linked to associated metadata, including information that is sequence-associated (length, publication date); taxonomic (viral genotype, subtype); and isolate-associated (isolation host species, date and location of sampling, isolation source).
 
