@@ -16,6 +16,6 @@ This extension contains a regularly updated, comprehensive set of SRLV sequences
 
 These sequences are linked to cleaned, standardised [metadata](#).
 
-Metadata are extracted from GenBank XML and standardised using GLUE's `GenbankXmlPopulator` module. However, in some cases isolate data are missing from GenBank entries. For many of these cases, we have obtained the values of missing data fields (as part of our SRLV origins investigation) and these missing values are 'patched in' to the Lentivirus-GLUE database when SRLV extension layer  is constructed, using GLUE's `textFilePopulator` module. The configuration of this bespoke data importer module is contained within this extension, and can be viewed [here]().
+Metadata are extracted from GenBank XML and standardised using GLUE's `GenbankXmlPopulator` module. However, in some cases isolate data are missing from GenBank entries. For many of these cases, we have obtained the values of missing data fields (as part of our SRLV origins investigation) and these missing values are 'patched in' to the Lentivirus-GLUE database when SRLV extension layer  is constructed, using GLUE's `textFilePopulator` module. The configuration of this bespoke data importer module is contained within this extension, and can be viewed [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/modules/build/extension/srlv/sideDataImporterSrlv.xml).
 
 * * * * *
