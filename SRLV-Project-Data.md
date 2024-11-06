@@ -1,6 +1,8 @@
 ## Genome Length Reference Sequences 
 
-The SRLV extension layer incorporates a set of genome-length SRLV reference sequences, described [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
+The SRLV extension layer incorporates a set of genome-length SRLV reference sequences obtained from NCBI Nucleotide, in a source called 'ncbi-refseqs-srlv'.
+
+The isolate and sequence data associated with these sequences can be found [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/tabular/extension/srlv/srlv-refseqs.tsv).
 
 To generate a revference phylogeny, phylogenetic relationships of these reference isolates were reconstructed using a maximum likelihood as implemented in RAXML. 
 
@@ -10,10 +12,10 @@ The SRLV extension layer incorporates all published SRLV sequence data linked to
 
 ## Nuccore Sequences 
 
-A comprehensive set of SRLV sequences downloaded from NCBI Nucleotide (GenBank). 
+This extension contains a regularly updated, comprehensive set of SRLV sequences downloaded from NCBI Nucleotide (GenBank), in a source called 'ncbi-nuccore-srlv'. This set excludes the genome length references described above.
 
 These sequences are linked to cleaned, standardised [metadata](#).
 
-Metadata are extracted from GenBank XML and standardised using GLUE's `GenbankXmlPopulator` module.
+Metadata are extracted from GenBank XML and standardised using GLUE's `GenbankXmlPopulator` module. However, in some cases isolate data are missing from GenBank entries. For many of these cases, we have obtained the values of missing data fields (as part of our SRLV origins investigation) and these missing values are 'patched in' to the Lentivirus-GLUE database when SRLV extension layer  is constructed, using GLUE's `textFilePopulator` module. The configuration of this bespoke data importer module is contained within this extension, and can be viewed [here]().
 
 * * * * *
