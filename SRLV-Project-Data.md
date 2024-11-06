@@ -25,7 +25,7 @@ Additionally, this SRLV extension layer includes comprehensive metadata linked t
 Nuccore Sequences
 -----------------
 
-This extension contains a regularly updated set of SRLV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-nuccore-srlv." This set excludes the genome-length references listed above.
+The SRLV extension layer contains a regularly updated set of SRLV sequences downloaded from NCBI Nucleotide (GenBank), under the source "ncbi-nuccore-srlv." This set excludes the genome-length references listed above.
 
 These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module. In cases where isolate data are missing from GenBank entries, we have supplemented these fields with values obtained through our SRLV origins investigation. Missing data are added to the Lentivirus-GLUE database using GLUE's `textFilePopulator` module, configured in this [XML file](https://github.com/giffordlabcvr/Lentivirus-GLUE-SRLV/blob/main/modules/build/extension/srlv/sideDataImporterSrlv.xml).
 
@@ -43,3 +43,5 @@ The alignment tree defines three clade categories:
 1.  **Subgenus**: Ovine-Caprine
 2.  **Genotype**: Follows established nomenclature, with Genotype C grouped as a subtype within the broader B-like clade. This grouping aligns with the rooted SRLV phylogeny.
 3.  **Subtype**: Defined only for subtypes established by the complete genome phylogeny. Sequences without subtype assignments may represent unique lineages for which genome-length sequences are unavailable.
+
+* * * * *
