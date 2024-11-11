@@ -28,8 +28,6 @@ This hypothesis has implications for the origins of SRLV-A in Europe, Africa, an
 
 <br>
 
-Here is a refined version of the final paragraph to enhance clarity, flow, and cohesiveness:
-
 In 2012, the Gifford Lab had the unique opportunity to sample SRLVs in the Levant, revealing a high diversity of SRLV strains in the region. While this study provided valuable insights, it was inconclusive regarding the ancient origins of SRLV genotypes. However, the presence of basal SRLV-A lineages across the Levant suggests a potential Western Eurasian origin for SRLV-A, although alternative explanations remain plausible.
 
 <img src="./images/srlvs-lebanon-small.png">
