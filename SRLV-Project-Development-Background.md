@@ -28,7 +28,7 @@ This hypothesis has implications for the origins of SRLV-A in Europe, Africa, an
 
 <br>
 
-In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region. Data obtained from this expedition helped establish that a high diversity of SRLV strains circulates in this area, but were inconclusive with regards to the ancient origins of the SRLV genotypes. Richer sampling of SRLV diversity in Central Asia may shed light on the relationship between small ruminant breed dispersal and SRLV diversity. 
+In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region. Data obtained from this expedition helped establish that a high diversity of SRLV strains circulates in this area, but were inconclusive with regards to the ancient origins of the SRLV genotypes. The study did reveal the widespread presence of basal SRLV-A lineages in the Levant region. This is compatible with the idea that the ancient origins of SRLV-A lie in Western Eurasia, but could also be explained in other ways. Richer sampling of SRLV diversity in Central Asia is required, and this would likely shed light on the relationship between small ruminant breed dispersal and SRLV diversity. 
 
 <img src="./images/srlvs-lebanon-small.png">
 
