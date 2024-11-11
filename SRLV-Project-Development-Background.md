@@ -36,8 +36,7 @@ In 2012, the Gifford Lab had the unique opportunity to sample SRLVs in the Levan
 
 A more comprehensive sampling of SRLV diversity - particularly in Central Asia will be required to elucidate the relationship between small ruminant breed dispersal and SRLV diversity. Such research could clarify whether the ancestral distribution of SRLV genotypes in Eurasia reflects an ancient East-West division, thereby enabling assessment of the hypothesis that the mid-20th-century export of Central Asian karakul sheep—introducing them to East Eurasian breeds—contributed to the emergence of SRLV-associated diseases within these populations.
 
-Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE can support further investigation of SRLV origins hypotheses. 
-
+The SRLV extension within Lentivirus-GLUE represents a novel approach to investigating viral origins and emergence, specifically tailored to SRLVs, by integrating diverse datasets into an open, reproducible framework. This resource combines sequences with detailed annotations, metadata, alignments, and phylogenies, creating a comprehensive platform for exploring SRLV diversity and testing hypotheses about viral evolution. Designed to incorporate both unpublished and publicly available data, it functions not only as a data repository but also as a robust tool for structured, reproducible analyses via GLUE—a cross-platform tool available on GitHub. By adhering to data-oriented principles that preserve the integrity of original data, this framework enables users to perform independent analyses or harness GLUE's integrated tools for collaborative research. This adaptable model can be applied to other viruses with unresolved origins and emergence questions, offering a standardized approach to evaluate competing hypotheses and fostering shared scientific insight.
 
 <br>
 
