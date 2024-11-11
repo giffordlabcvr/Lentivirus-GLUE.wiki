@@ -28,13 +28,18 @@ This hypothesis has implications for the origins of SRLV-A in Europe, Africa, an
 
 <br>
 
-In 2012, the Gifford Lab had the opportunity to sample SRLVs in the Levant region. Data obtained from this expedition helped establish that a high diversity of SRLV strains circulates in this area, but were inconclusive with regards to the ancient origins of the SRLV genotypes. The study did reveal the widespread presence of basal SRLV-A lineages in the Levant region. This is compatible with the idea that the ancient origins of SRLV-A lie in Western Eurasia, but could also be explained in other ways. Richer sampling of SRLV diversity in Central Asia is required, and this would likely shed light on the relationship between small ruminant breed dispersal and SRLV diversity. 
+Here is a refined version of the final paragraph to enhance clarity, flow, and cohesiveness:
+
+In 2012, the Gifford Lab had the unique opportunity to sample SRLVs in the Levant, revealing a high diversity of SRLV strains in the region. While this study provided valuable insights, it was inconclusive regarding the ancient origins of SRLV genotypes. However, the presence of basal SRLV-A lineages across the Levant suggests a potential Western Eurasian origin for SRLV-A, although alternative explanations remain plausible.
 
 <img src="./images/srlvs-lebanon-small.png">
 
 >Photos from the Gifford Lab SRLV sampling expedition in Lebanon in 2012. The aim was investigate SRLV diversity in the regions where small ruminant domestication is thought to have originally occurred.
 
-Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE can support further investigation of SRLV origins hypotheses.
+A more comprehensive sampling of SRLV diversity across Central Asia is essential to elucidate the relationship between small ruminant breed dispersal and SRLV diversity. Such research could clarify whether the ancestral distribution of SRLV genotypes in Eurasia reflects an ancient East-West division, thereby enabling assessment of the hypothesis that the mid-20th-century export of Central Asian karakul sheep—introducing them to East Eurasian breeds—contributed to the emergence of SRLV-associated diseases within these populations.
+
+Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE can support further investigation of SRLV origins hypotheses. 
+
 
 <br>
 
