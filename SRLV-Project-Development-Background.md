@@ -10,7 +10,7 @@ Given the complexity and chronic nature of SRLV infections, molecular sequence a
 
 ## Initial Development of the SRLV Extension Layer
 
-The SRLV extension layer of **Lentivirus-GLUE** was initially constructed as part of [an investigation](https://doi.org/10.1093/ve/vead005) into SRLV emergence and origins, conducted in the Gifford lab. A preliminary investigation of published SRLV sequence data had led to the hypothesis that the two major SRLV genotypes (A and B) emerged in paralell with distinct small ruminant breeds and subpopulations in the Eastern versus Western hemispheres. In other words, A-like SRLV lineages were proposed to have evolved in Asia, whereas the B-like lineages were proposed to have evolved in Europe.
+The SRLV extension layer of **Lentivirus-GLUE** was initially constructed as part of [an investigation](https://doi.org/10.1093/ve/vead005) into SRLV emergence and origins, conducted in the Gifford lab. A preliminary investigation of published SRLV sequence data had led to the hypothesis that the two major SRLV genotypes (A and B) emerged in parallel with distinct small ruminant breeds and subpopulations in the Eastern versus Western hemispheres. In other words, A-like SRLV lineages were proposed to have evolved in Asia, whereas the B-like lineages were proposed to have evolved in Europe.
 
 Notably, SRLV-C, which is only known to occur in primitive sheep breeds in North Western Europe, is B-like, grouping basally with respect to all other B-like lineages in molecular phylogenies. This suggests SRLV-C might reflect the descendants of progenitor strains that were introduced to Europe during the early spread of agropastoralism.
 
