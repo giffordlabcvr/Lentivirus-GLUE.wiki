@@ -30,12 +30,10 @@ In 2012, the Gifford Lab sampled SRLV diversity in the Lebanon, revealing a high
 
 <img src="./images/srlvs-lebanon-small.png">
 
->Photos from the Gifford Lab SRLV sampling expedition in Lebanon in 2012. The aim was investigate SRLV diversity in the regions where small ruminant domestication is thought to have originally occurred.
+>Sampling SRLV diversity in Lebanon, 2012. The aim was investigate SRLV diversity in the regions where small ruminant domestication is thought to have originally occurred. 
 
-By integrating diverse datasets into an open, reproducible framework, the SRLV extension within Lentivirus-GLUE represents a novel approach to investigating viral origins and emergence. This resource combines SRLV sequence data with annotations, metadata, alignments, and phylogenies, creating a comprehensive platform for testing hypotheses about SRLV evolution. The extension can integrate novel, unpublished data to function  as a platform for structured, reproducible analyses. 
-
-By adhering to data-oriented principles that preserve the integrity of original data, the extension project can provide a basis for both independent analyses outside of GLUE, or through harnessing GLUE's integrated tools. Online version control systems (such as GitHub) provide a transparent mechanism for managing these collaborations. 
-
+The SRLV extension of Lentivirus-GLUE demonstrates a novel, open approach to investigating viral origins and emergence, in which the diverse datasets required for these analysis are integrated into an open, extensible framework. This resource combines SRLV sequence data with annotations, metadata, alignments, and phylogenies, creating a comprehensive platform for structured, reproducible analyses and transparent hypotheses testing. Because it adheres to data-oriented principles that preserve the integrity of original data, it can provide a basis for both independent analyses outside of GLUE, as well as for investigations that harness GLUE's integrated tools. Hosting in GitHub (or another online version control system) provides a transparent mechanism for managing collaborative research in this framework.
+ 
 This adaptable model can be applied to other viruses with unresolved origins and emergence questions, offering a standardized approach to evaluate competing hypotheses and fostering shared scientific insight.
 
 <br>
