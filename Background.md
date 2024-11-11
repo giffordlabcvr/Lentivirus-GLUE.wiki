@@ -4,7 +4,7 @@ Lentiviruses are complex retroviruses known for their ability to infect non-divi
 
 The high genetic variability of lentiviruses, and their complex immune evasion strategies, make them challenging to manage and treat. Comparative genomics is essential to understand lentivirus biology, as it reveals evolutionary patterns, functional elements, and mechanisms of immune evasion and pathogenicity. These insights are crucial for developing effective treatments and vaccines.
 
-The GLUE software framework provides an extensible, standardized platform for virus genomic analysis. GLUE projects incorporate all essential data items, such as sequences, alignments, and genome annotations, and organize these in a relational database. This minimizes manual pre-processing, enabling efficient, reproducible analyses.
+The **GLUE** software framework provides an extensible, standardized platform for virus genomic analysis. GLUE projects incorporate all essential data items, such as sequences, alignments, and genome annotations, and organize these in a relational database. This minimizes manual pre-processing, enabling efficient, reproducible analyses.
 
 **Lentivirus-GLUE** is a GLUE project designed to facilitate comparative genomic analysis of lentivirus genomes.
 
