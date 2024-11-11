@@ -34,7 +34,7 @@ In 2012, the Gifford Lab had the unique opportunity to sample SRLVs in the Levan
 
 >Photos from the Gifford Lab SRLV sampling expedition in Lebanon in 2012. The aim was investigate SRLV diversity in the regions where small ruminant domestication is thought to have originally occurred.
 
-A more comprehensive sampling of SRLV diversity across Central Asia is essential to elucidate the relationship between small ruminant breed dispersal and SRLV diversity. Such research could clarify whether the ancestral distribution of SRLV genotypes in Eurasia reflects an ancient East-West division, thereby enabling assessment of the hypothesis that the mid-20th-century export of Central Asian karakul sheep—introducing them to East Eurasian breeds—contributed to the emergence of SRLV-associated diseases within these populations.
+A more comprehensive sampling of SRLV diversity - particularly in Central Asia will be required to elucidate the relationship between small ruminant breed dispersal and SRLV diversity. Such research could clarify whether the ancestral distribution of SRLV genotypes in Eurasia reflects an ancient East-West division, thereby enabling assessment of the hypothesis that the mid-20th-century export of Central Asian karakul sheep—introducing them to East Eurasian breeds—contributed to the emergence of SRLV-associated diseases within these populations.
 
 Through its comprehensive database and phylogenetic tools, the SRLV extension in GLUE can support further investigation of SRLV origins hypotheses. 
 
