@@ -2,7 +2,7 @@
 
 Lentiviruses are complex retroviruses known for their ability to infect non-dividing cells, such as neurons and macrophages. They cause chronic diseases in humans and domestic animals. HIV, the virus responsible for AIDS, is the most well-known lentivirus, while others include Simian Immunodeficiency Virus (SIV) in primates and Feline Immunodeficiency Virus (FIV) in cats.
 
-Lentiviruses' high genetic variability, complex interactions with host immune systems, and immune evasion strategies make them challenging to manage and treat. Comparative genomics is essential in studying lentiviruses, as it reveals evolutionary patterns, functional elements, and mechanisms of immune evasion and pathogenicity. These insights are crucial for developing effective treatments and vaccines.
+The high genetic variability of lentiviruses, and their complex immune evasion strategies, make them challenging to manage and treat. Comparative genomics is essential to understand lentivirus biology, as it reveals evolutionary patterns, functional elements, and mechanisms of immune evasion and pathogenicity. These insights are crucial for developing effective treatments and vaccines.
 
 The GLUE software framework provides an extensible, standardized platform for virus genomic analysis. GLUE projects incorporate all essential data items, such as sequences, alignments, and genome annotations, and organize these in a relational database. This minimizes manual pre-processing, enabling efficient, reproducible analyses.
 
