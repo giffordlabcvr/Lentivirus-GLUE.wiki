@@ -47,7 +47,7 @@ Please note that genotype assignments  are currently limited to SRLV genotypes a
 
 -   **Genotype A**: A0, A1, A3, A4, A8, A18
 -   **Genotype B**: B1, B2, B3
--   **Genotype C**
+-   **Genotype C** (Regarded as a subtype of genotype B)
 -   **Genotype E**: E1, E2
 
 The SRLV genotyping tool was developed by repurposing an SRLV sequence dataset initially collected to investigate viral origins and emergence (see above). This reflects GLUE's foundational premise: genomics datasets can be shared and reused across distinct analytical contexts, maximizing the utility of genomics data and supporting comprehensive investigations into SRLV diversity and evolution.
