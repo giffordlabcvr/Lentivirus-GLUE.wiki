@@ -3,8 +3,9 @@
 1. **[Home](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)**
 2. **[[Background]]**
 3. **[[Requirements]]**
-4. **[[Installation]]**
-5. **[Usage](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Usage-Overview)**
+4. **[[Docker Installation]]**
+4. **[[Native Installation]]**
+6. **[Usage](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Usage-Overview)**
 
 ## GLUE Concepts
 
