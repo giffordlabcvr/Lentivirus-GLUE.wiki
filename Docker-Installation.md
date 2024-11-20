@@ -38,7 +38,7 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 
 Now install the pre-built Lentivirus-GLUE dataset into the `gluetools-mysql` container. 
 
-To install the minimal database:
+To install the minimal lentivirus database:
 
 ```
 docker exec gluetools-mysql installGlueProject.sh lentivirus_glue
@@ -47,7 +47,7 @@ docker exec gluetools-mysql installGlueProject.sh lentivirus_glue
 To install the SRLV extension  with all NCBI sequences included:
 
 ```
-docker exec gluetools-mysql installGlueProject.sh ncbi_lentivirus_glue
+docker exec gluetools-mysql installGlueProject.sh srlv_glue
 ```
 
 ### 4\. Start a GLUE Shell Session
