@@ -81,13 +81,15 @@ GLUE>
 You should see the lentivirus project when you tell the console to list projects as follows:
 
 ```
-GLUE> list project
-+======+===============================================+
-| name |                  description                  |
-+======+===============================================+
-| lentivirus | Core GLUE project for the rabies virus (Lentivirus) |
-+======+===============================================+
+Mode path: /
+GLUE> list project 
++============+=================================+
+|    name    |           description           |
++============+=================================+
+| lentivirus | A GLUE project for lentiviruses |
++============+=================================+
 Projects found: 1
+Mode path: /
 ```
 
 This User Guide contains detailed instructions on how to interact with the lentivirus project. See [here](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Usage-Overview) for an overview.
