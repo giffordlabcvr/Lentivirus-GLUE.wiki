@@ -47,7 +47,13 @@ docker exec gluetools-mysql installGlueProject.sh lentivirus_glue
 To install the SRLV extension  with all NCBI sequences included:
 
 ```
-docker exec gluetools-mysql installGlueProject.sh srlv_glue
+docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_srlv
+```
+
+To install the ERV extension, including all ERV sequences:
+
+```
+docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_erv
 ```
 
 ### 4\. Start a GLUE Shell Session
