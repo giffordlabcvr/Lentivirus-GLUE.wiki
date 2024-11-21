@@ -51,7 +51,6 @@ Lentiviral ERV sequences were identified via **Database-Integrated Genome Screen
 ### Supporting Files
 
 -   **Genomic location data:** [View table](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-side-data.tsv)
--   **Reference library for classification:** [Download reference library](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/lentivirus-references.faa)
 -   **Input parameters for DIGS:** [View parameters](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/lentivirus-screen.ctl)
 
 ### Additional Context
