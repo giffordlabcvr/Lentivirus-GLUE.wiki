@@ -17,12 +17,12 @@ This resource leverages the GLUE software framework, providing an efficient, sta
 
 ## Getting Started
 
-To begin using Lentivirus-GLUE for comparative genomic analysis, follow these steps:
+To begin using Lentivirus-GLUE for comparative genomic analysis, you can choose between:
 
-1. **Install GLUE**: First, install the GLUE software framework, which forms the backbone of Lentivirus-GLUE. You can either opt for a native installation or use Docker, depending on your preferences and system setup.
-2. **Download and Import the Core Project**: Once GLUE is installed, download the Lentivirus-GLUE core project, which contains the essential lentivirus sequences, annotations, and alignment data. After downloading, import the core project into GLUE to start working with the data.
-3. **Optionally Build Project Extensions**: Lentivirus-GLUE can be extended with additional datasets and analysis tools. For example, you can add the Lentivirus-GLUE-ERV extension, which integrates endogenous retrovirus (ERV) sequences derived from lentiviruses.
+-   **[Docker-based installation](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Docker-Installation)** for ease of deployment.
+-   **[Native installation](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Native-Installation)** for traditional setup.
 
+Lentivirus-GLUE can be installed as a prebuilt database for quick setup or constructed from scratch for more customization.
 
 
 * * * * *
