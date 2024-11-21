@@ -34,7 +34,7 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 > [!NOTE]
 > The container was started in detached mode, and will run in the background as a daemon.  This will provide GLUE with its persistent database storage inbetween GLUE sessions.
 
-### 3\. Install the Lentivirus-GLUE Project
+### 3\. Install the Desired Lentivirus-GLUE Project
 
 Now install whichever pre-built Lentivirus-GLUE dataset you wish to work with into the `gluetools-mysql` container. 
 
