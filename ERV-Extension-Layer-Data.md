@@ -64,10 +64,13 @@ Raw Sequence Data (Individual ERV Loci)
 
 ### Overview
 
-Lentiviral ERV sequences were identified via **Database-Integrated Genome Screening (DIGS)** using the [DIGS tool](https://giffordlabcvr.github.io/DIGS-tool/). These include:
-
 1.  **FASTA sequences:** [Access all FASTA files](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/main/sources/erv/fasta-digs-erv)
+
+The FASTA sequences represent lentiviral ERVs identified by screening vertebrate genome assemblies downloaded from [NCBI Genomes](https://www.ncbi.nlm.nih.gov/genome/browse) using the **[Database-Integrated Genome Screening Tool](https://giffordlabcvr.github.io/DIGS-tool/). A complete list of genomes screened is available [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/vertebrate-genomes-screened.csv).
+
 2.  **GenBank XML sequences:** [Access curated XML files](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/main/sources/erv/ncbi-curated-erv)
+
+These are ERV sequences generated via PCR and submitted to GenBank.
 
 ### Supporting Files
 
@@ -91,9 +94,6 @@ The **second component** is a composite of two distinct subcomponents separated 
 
 The **third component** of the ID defines the set of host species in which the ortholog occurs.
 
-### Additional Context
-
-ERVs were identified by screening vertebrate genome assemblies downloaded from [NCBI Genomes](https://www.ncbi.nlm.nih.gov/genome/browse). A complete list of genomes screened is available [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/vertebrate-genomes-screened.csv).
 
 * * * * * 
 
