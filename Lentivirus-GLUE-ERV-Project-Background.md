@@ -2,7 +2,7 @@
 
 <img src="images/lentivirus-glue-erv.png" align="right" alt="" width="300"/>
 
-The **Lentivirus-GLUE-ERV** project is an extension to **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** that incorporates data from **endogenous retroviruses (ERVs)**.
+The **[Lentivirus-GLUE-ERV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV)** project is an extension to **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki)** that incorporates data from **endogenous retroviruses (ERVs)**.
 
 ERVs are retrovirus-derived DNA sequences that occur in the germline genomes of host species. ERVs arise when retroviruses infect germline cells (i.e. spermatozoa, eggs, or early embryonic cells) so that integrated retrovirus DNA is vertically inherited as a novel host allele.
 
