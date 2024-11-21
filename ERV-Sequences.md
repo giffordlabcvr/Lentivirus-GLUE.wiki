@@ -26,7 +26,7 @@ Click to download each sequence in FASTA format:
 Annotated Consensus Reference Sequences (PDFs)
 ----------------------------------------------
 
-Annotated paleovirus reference sequences, as collated from published manuscripts, are available in PDF format for each species:
+Figures illustrating snnotated paleovirus reference sequences, as collated from published manuscripts, are available in PDF format for each species:
 
 * Rabbit endogenous lentivirus K: [RELIK](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/RELIK.pdf)
 * Prosimian immunodeficiency virus 1: [pSIV-1](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/pSIV1.pdf)
