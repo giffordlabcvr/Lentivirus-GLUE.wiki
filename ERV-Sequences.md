@@ -16,6 +16,11 @@ Click to download each sequence in FASTA format:
 -   **Dermopteran endogenous lentivirus (DELV):** [Download DELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/DELV-con.fna)
 -   **Springhare endogenous lentivirus (SpELV):** [Download SpELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/SpELV-con.fna)
 
+### Genome Feature Definitions
+
+Putative ancestral open reading frames (ORFs) encoding accessory genes have been identified in many endogenous lentiviruses. In some cases these represent clear homologs of the accessory genes found in exogenous lentiviruses, but in others it remains unclear whether they are homologs of previously described accessory genes or distinct genes. We therefore extended the set of lentivirus [genome features](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvFeatures.glue) defined in our core project to include these putatively distinct genes.
+
+
 ### Supplemental Resources
 
 -   **Genome feature annotations:** [View feature annotations](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)
