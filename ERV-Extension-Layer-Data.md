@@ -1,19 +1,3 @@
-Table of Contents
------------------
-
-1.  [Consensus Reference Sequences](#consensus-reference-sequences)\
-    1.1 [Overview](#overview)\
-    1.2 [Reference Sequences](#reference-sequences)\
-    1.3 [Genome Feature Definitions](#genome-feature-definitions)\
-    1.4 [Supplemental Resources](#supplemental-resources)
-2.  [Annotated Consensus Reference Sequences (PDFs)](#annotated-consensus-reference-sequences-pdfs)
-3.  [Raw Sequence Data (Individual ERV Loci)](#raw-sequence-data-individual-erv-loci)\
-    3.1 [Overview](#overview-1)\
-    3.2 [Supporting Files](#supporting-files)\
-    3.3 [ERV Locus Nomenclature](#erv-locus-nomenclature)\
-    3.4 [Additional Context](#additional-context)
-4.  [Alignment Tree Extensions](#alignment-tree-extensions)
-
 Consensus Reference Sequences
 -----------------------------
 
