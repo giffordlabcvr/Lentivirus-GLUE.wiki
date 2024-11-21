@@ -34,7 +34,7 @@
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Lentivirus-GLUE-ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Schema-Extensions)**
-3. **[Sequences and Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Sequences)**
+3. **[Sequences and Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Extension-Layer-Data)**
 4. **[Nomenclature](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Nomenclature)**
 
 ## Primate Extension Project
