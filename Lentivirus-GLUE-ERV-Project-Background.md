@@ -22,3 +22,14 @@ The rarity of endogenous lentiviruses raises intriguing questions about their bi
 > **Abbreviations**: FIV = Feline immunodeficiency virus; SRLV = small ruminant lentivirus; BIV = Bovine immunodeficiency virus; RELIK = Rabbit endogenous lentivirus type K; EIAV = equine infectious anaemia virus; MELV = Mustelidae endogenous lentivirus; SIV = Simian immunodeficiency virus; PSIV = Prosimian immunodeficiency virus; DELV = Dermopteran endogenous lentivirus; SpELV = springhare endogenous lentivirus
 
 * * * * *
+
+## Aims of the ERV Project Layer
+
+ERVs provide a unique source of retrospective information about the long-term history and retroviruses and their hosts. ERVs derived from lentiviruses are very rare, and for decades they were assumed not to occur. However, whole genome sequencing of vertebrates in the 2000s led to the discovery of lentivirus-derived ERV insertions derived in a variety of species genomes. 
+
+Progress in characterising ERVs has been hampered by the challenges encountered attempting to analyse their fragmentary and degenerated sequences. This greatly complicates comparative genomic analysis. **Lentivirus-GLUE** aims to address these issues for lentiviral ERVs. it applies a set of programmatic principles for systematically organising and refining the ERV 'fossil record'.
+
+
+
+* * * * *
+
