@@ -25,22 +25,12 @@
 4. **[[Reference Sequences]]**
 5. **[[Multiple Sequence Alignments]]**
 
-## Primate Extension Project
-
-1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Development-Background)**
-
 ## SRLV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
 3. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
 
-## Other Extension Projects
-
-1. **[[Feline lentiviruses]]**
-2. **[[Equine lentiviruses]]**
-3. **[[Bovine lentiviruses]]**
-
-## ERV Project
+## ERV Extension Project
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Lentivirus-GLUE-ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Schema-Extensions)**
@@ -49,6 +39,17 @@
 4. **[Reference Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
 5. **[Alignments](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-MSAs)**
 6. **[Nomenclature](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Nomenclature)**
+
+## Primate Extension Project
+
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Development-Background)**
+
+## Other Extension Projects
+
+1. **[[Feline lentiviruses]]**
+2. **[[Equine lentiviruses]]**
+3. **[[Bovine lentiviruses]]**
+
 
 ## Reference
 
