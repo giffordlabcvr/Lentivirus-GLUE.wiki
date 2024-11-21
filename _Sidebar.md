@@ -34,9 +34,8 @@
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Lentivirus-GLUE-ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Schema-Extensions)**
-2. **[Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Sequences)**
-3. **[Genome Features](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Genome-Features)**
-4. **[Reference Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Reference-Sequences)**
+3. **[Sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Sequences)**
+4. **[Genome Features](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Paleovirus-Genome-Features)**
 5. **[Alignments](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-MSAs)**
 6. **[Nomenclature](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Nomenclature)**
 
