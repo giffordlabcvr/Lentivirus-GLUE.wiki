@@ -49,6 +49,11 @@ To install the SRLV extension  with all NCBI sequences included:
 ```
 docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_srlv
 ```
+To install the EIAV extension  with all NCBI sequences included:
+
+```
+docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_equine
+```
 
 To install the ERV extension, including all ERV sequences:
 
