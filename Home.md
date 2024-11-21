@@ -1,8 +1,9 @@
-Welcome to the **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE)** User Guide!
-
 ## Project Overview
 
 <img src="images/lentivirus-glue.png" align="right" alt="" width="300"/>
+
+Welcome to the **[Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE)** User Guide!
+
 
 **Lentivirus-GLUE** is a specialized resource designed to support comparative genomic and evolutionary analysis of lentiviruses, developed using the **[GLUE](http://glue-tools.cvr.gla.ac.uk/)** framework. Lentiviruses are complex retroviruses that cause chronic diseases in humans and animals, with **HIV-1** being the most well-known example. 
 
