@@ -1,23 +1,32 @@
-## Consensus Reference Sequences
+Consensus Reference Sequences
+-----------------------------
 
-For each lentiviral paleovirus species, we have defined a 'master' reference sequence, as follows:
+### Overview
 
-* Rabbit endogenous lentivirus K: ([RELIK con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/RELIK-con.fna))
-* Prosimian immunodeficiency virus 1: ([PSIV1-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//PSIV1-con.fna))
-* Prosimian immunodeficiency virus 2: ([PSIV2-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//PSIV2-con.fna))
-* Mustelid endogenous lentivirus: ([MELV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//MELV-con.fna))
-* Dermopteran endogenous lentivirus: ([DELV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//DELV-con.fna))
-* Springhare endogenous lentivirus: ([SpELV](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv//SpELV-con.fna))
+For each lentiviral paleovirus species, we have defined a "master" reference sequence. These represent reconstructed genomes of ancestral lentiviruses, which gave rise to ERV lineages.
 
-The paleovirus reference sequences represent the efforts of researchers to reconstruct, as closely as possible, the genomes of the ancestral lentiviruses that gave rise to ERV lineages.
+### Reference Sequences
 
-All reference sequences are linked to auxiliary data in [tabular format](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-refseqs-side-data.tsv).
+Click to download each sequence in FASTA format:
 
-We defined the known locations of lentivirus genome features on paleovirus reference sequences (see [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)).
+-   **Rabbit endogenous lentivirus K (RELIK):** [Download RELIK-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/RELIK-con.fna)
+-   **Prosimian immunodeficiency virus 1 (PSIV1):** [Download PSIV1-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/PSIV1-con.fna)
+-   **Prosimian immunodeficiency virus 2 (PSIV2):** [Download PSIV2-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/PSIV2-con.fna)
+-   **Mustelid endogenous lentivirus (MELV):** [Download MELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/MELV-con.fna)
+-   **Dermopteran endogenous lentivirus (DELV):** [Download DELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/DELV-con.fna)
+-   **Springhare endogenous lentivirus (SpELV):** [Download SpELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/SpELV-con.fna)
 
-### Annotated Consensus Reference Sequence PDFs
+### Supplemental Resources
 
-Collated from published manuscripts:
+-   **Genome feature annotations:** [View feature annotations](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)
+-   **Auxiliary metadata in tabular format:** [View table](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-refseqs-side-data.tsv)
+
+* * * * *
+
+Annotated Consensus Reference Sequences (PDFs)
+----------------------------------------------
+
+Annotated paleovirus reference sequences, as collated from published manuscripts, are available in PDF format for each species:
 
 * Rabbit endogenous lentivirus K: [RELIK](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/RELIK.pdf)
 * Prosimian immunodeficiency virus 1: [pSIV-1](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/pdf/pSIV1.pdf)
