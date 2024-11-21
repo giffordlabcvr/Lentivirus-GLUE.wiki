@@ -8,6 +8,8 @@ The **GLUE** software framework provides an extensible, standardized platform fo
 
 **Lentivirus-GLUE** is a GLUE project designed to facilitate comparative genomic analysis of lentivirus genomes.
 
+* * * * *
+
 ## Comparative Genomics & Lentiviruses
 
 Comparative genomics offers a powerful approach to studying viruses by comparing genomes across species and strains. This approach provides insights into viral evolution, host interactions, pathogenic mechanisms, and potential therapeutic strategies.
@@ -35,6 +37,7 @@ Key applications in lentivirus research include:
 7.  **Probing Functional Genomics and Viral Gene Expression**\
     Comparative studies can extend to functional genomics by examining how gene variations affect viral expression during different stages of the viral life cycle. This includes analyzing regulatory elements like long terminal repeats (LTRs), helping researchers understand how lentiviruses control gene expression in different host cells and aiding therapeutic development.
 
+* * * * *
 
 ## Lentivirus-GLUE and Comparative Genomics
 
