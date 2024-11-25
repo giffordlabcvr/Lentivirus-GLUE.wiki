@@ -55,7 +55,9 @@ Figures illustrating snnotated paleovirus reference sequences, as collated from 
 -   **Genomic location data:** [View table](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-side-data.tsv)
 -   **Input parameters for DIGS:** [View parameters](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/lentivirus-screen.ctl)
 
-### ERV Locus Nomenclature
+* * * * *
+
+## ERV Locus Nomenclature
 
 We have applied a [systematic approach](https://retrovirology.biomedcentral.com/articles/10.1186/s12977-018-0442-1) to naming lentivirus ERV lineages and loci.
 
