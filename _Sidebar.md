@@ -39,8 +39,9 @@
 ## Other Extension Projects
 
 1. **[[Feline lentiviruses]]**
-2. **[[Equine lentiviruses]]**
-3. **[[Bovine lentiviruses]]**
+2. **[[Bovine lentiviruses]]**
+
+* * * * *
 
 ## GLUE Concepts
 
