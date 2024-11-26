@@ -14,6 +14,12 @@ The reference phylogeny defines the following genotypes and subtypes:
 -   **Genotype C**
 -   **Genotype E**: E1, E2
 
+
+* * * * *
+
+Sequence-Linked 'Side Data'
+---------------------------
+
 Additionally, this SRLV extension layer includes comprehensive metadata linked to each SRLV sequence. Metadata categories include:
 
 -   Sequence information (length, publication date)
