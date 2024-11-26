@@ -17,8 +17,8 @@ The reference phylogeny defines the following genotypes and subtypes:
 
 * * * * *
 
-Sequence-Linked 'Side Data'
----------------------------
+Sequence Metadata
+-----------------
 
 Additionally, this SRLV extension layer includes comprehensive metadata linked to each SRLV sequence. Metadata categories include:
 
