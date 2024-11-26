@@ -24,7 +24,6 @@
 ## EIAV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Project-Development-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Project-Data)**
-3. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Genotyping-Tools)**
 
 ## ERV Extension Project
 
