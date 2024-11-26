@@ -37,33 +37,23 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 
 * * * * *
 
-
 ### 3\. Install the Desired Lentivirus-GLUE Project
 
-Now install whichever pre-built Lentivirus-GLUE dataset you wish to work with into the `gluetools-mysql` container. 
-
-To install the **core project** (a minimal lentivirus resource) only:
+Install your chosen Lentivirus-GLUE dataset into the `gluetools-mysql` container. Use the following command, replacing `<project_name>` with the specific project you wish to install:
 
 ```
-docker exec gluetools-mysql installGlueProject.sh lentivirus_glue
+docker exec gluetools-mysql installGlueProject.sh <project_name>
 ```
 
-To install the **SRLV extension**  with all NCBI sequences included:
+Available options for `<project_name>`:
 
-```
-docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_srlv
-```
-To install the **EIAV extension**  with all NCBI sequences included:
+-   **`lentivirus_glue`**: Core project (minimal lentivirus resource)
+-   **`lentivirus_glue_srlv`**: SRLV extension with all NCBI sequences included
+-   **`lentivirus_glue_eiav`**: EIAV extension with all NCBI sequences included
+-   **`lentivirus_glue_fiv`**: FIV extension with all NCBI sequences included
+-   **`lentivirus_glue_bovine`**: Bovine extension with all NCBI sequences included
+-   **`lentivirus_glue_erv`**: ERV extension, including all lentivirus ERV sequences and consensuses
 
-```
-docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_eiav
-```
-
-To install the **ERV extension**, including all lentivirus ERV sequences and consensuses:
-
-```
-docker exec gluetools-mysql installGlueProject.sh lentivirus_glue_erv
-```
 
 * * * * *
 
