@@ -37,7 +37,21 @@ gunzip lentivirus_glue.sql.gz
 /usr/local/mysql/bin/mysql --user=gluetools --password=glue12345 GLUE_TOOLS < lentivirus_glue.sql
 ```
 
+4.  **Verify Installation**\
+    Start the GLUE command-line interpreter and verify that the project has been loaded:
 
+```
+Mode path: /
+GLUE> list project
++==============+==============================================================+
+|     name     |                        description                           |
++==============+==============================================================+
+| lentivirus   | A GLUE project for lentivirus comparative genomics           |
++==============+==============================================================+
+Projects found: 1
+Mode path: /
+GLUE>
+```
 
 
 ## Local Project Build 
