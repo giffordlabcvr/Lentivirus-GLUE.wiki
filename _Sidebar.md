@@ -9,16 +9,6 @@
 4. **[[Native Installation]]**
 6. **[Usage](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Usage-Overview)**
 
-## GLUE Concepts
-
-1. **[Project Data Model](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Schema)**
-2. **[[Command Layer]]**
-3. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Schema-Extensions)**
-4. **[[Modules]]**
-5. **[Alignments](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Alignment-Tree)**
-6. **[[Variations]]**
-7. **[[Scripting Layer]]**
-
 ## Lentivirus Core Project
 
 1. **[Overview](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Overview)**
