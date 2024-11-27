@@ -14,6 +14,8 @@ The wild horse population on Shackleford Banks, North Carolina, believed to desc
 
 <img src="./images/eiav-shackleford.png">
 
+> The wild horses of Shackleford Banks are a unique population of feral horses that roam the Shackleford Banks, a barrier island in the Outer Banks of North Carolina, USA. It is believed that the Shackleford Banks horses are descendants of Spanish mustangs brought to the Americas during the colonial period, possibly as early as the 16th century. Shipwrecks, abandoned settlements, or intentional release by early settlers may have led to the establishment of the herd on the island.
+
 In 2008--2009, three quarantined horses (SB1, SB2, and SB3) developed severe clinical signs of **Equine Infectious Anemia (EIA)** after over a decade of appearing healthy, demonstrating that long-term inapparent carriers can experience severe disease recrudescence. Two of these horses were euthanized due to the severity of their symptoms.
 
 Genetic analysis of the virus isolated from these horses revealed closely related strains unique to the Shackleford horses, distinct from other global EIAV strains. These findings suggest a long-standing, geographically constrained EIAV lineage in this population.
