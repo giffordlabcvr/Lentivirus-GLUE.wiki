@@ -3,7 +3,7 @@ Genome-Length Reference Sequences
 
 The EIAV extension layer includes a set of genome-length EIAV reference sequences from NCBI Nucleotide, in a source called "ncbi-refseqs-eiav."
 
-Details for each isolate and sequence can be found in the accompanying [data file](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/tabular/extension/eiav/eiav-refseqs.tsv).
+Details for each isolate and sequence can be found in the accompanying [data file](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/tabular/extension/equine/eiav-refseqs.tsv).
 
 A reference phylogeny was generated using maximum likelihood phylogenetic reconstruction, implemented in RAXML. An annotated phylogeny **[PDF](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/trees/internal/eiavReferencePhylogenyMidpointRerooted.tree.pdf)** is provided in this repository.
 
