@@ -10,7 +10,7 @@ There is no vaccine or cure for EIA, making prevention and control critical. Mea
 Initial Development of the EIAV Extension Layer
 -----------------------------------------------
 
-The wild horse population on Shackleford Banks, North Carolina, believed to descend from Spanish horses abandoned in the 16th century, has a unique genetic heritage. In the 1990s, a significant portion of this population was found to be infected with **Equine Infectious Anemia Virus (EIAV)**, a lentivirus related to HIV-1. Infected horses were relocated to a quarantine facility to preserve their genetic lineage.
+The EIAV extension layer was originally developed in association with a study of EIAV origins, focussing on an isolated population of wild American horses. The wild horse population on Shackleford Banks, North Carolina, believed to descend from Spanish horses abandoned in the 16th century, has a unique genetic heritage. In the 1990s, a significant portion of this population was found to be infected with **Equine Infectious Anemia Virus (EIAV)**, a lentivirus related to HIV-1. Infected horses were relocated to a quarantine facility to preserve their genetic lineage.
 
 <img src="./images/eiav-shacklefordbanks-1.jpg">
 
