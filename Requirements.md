@@ -6,6 +6,8 @@ The **[Native Install](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Nat
 
 Several GLUE functions also require integration of external software including **BLAST+**, **MAFFT** & **RAxML**. Each of these will need to be installed separately if installing GLUE natively.
 
+* * * * *
+
 ## Docker Install
 
 The **[Docker Container](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Docker-Installation)** option requires only installation of the **Docker Engine**. However, it will require the user to learn some core basic concepts if unfamiliar with the Docker environment.
