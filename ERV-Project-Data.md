@@ -12,18 +12,18 @@ For each lentiviral paleovirus species, we have defined a "master" reference seq
 
 Click to download each sequence in FASTA format:
 
--   **Rabbit endogenous lentivirus K (RELIK):** [Download RELIK-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/RELIK-con.fna)
--   **Prosimian immunodeficiency virus 1 (PSIV1):** [Download PSIV1-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/PSIV1-con.fna)
--   **Prosimian immunodeficiency virus 2 (PSIV2):** [Download PSIV2-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/PSIV2-con.fna)
--   **Mustelid endogenous lentivirus (MELV):** [Download MELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/MELV-con.fna)
--   **Dermopteran endogenous lentivirus (DELV):** [Download DELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/DELV-con.fna)
--   **Springhare endogenous lentivirus (SpELV):** [Download SpELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/sources/erv/fasta-refseqs-erv/SpELV-con.fna)
+-   **Rabbit endogenous lentivirus K (RELIK):** [Download RELIK-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/sources/erv/fasta-refseqs-erv/RELIK-con.fna)
+-   **Prosimian immunodeficiency virus 1 (PSIV1):** [Download PSIV1-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/sources/erv/fasta-refseqs-erv/PSIV1-con.fna)
+-   **Prosimian immunodeficiency virus 2 (PSIV2):** [Download PSIV2-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/sources/erv/fasta-refseqs-erv/PSIV2-con.fna)
+-   **Mustelid endogenous lentivirus (MELV):** [Download MELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/sources/erv/fasta-refseqs-erv/MELV-con.fna)
+-   **Dermopteran endogenous lentivirus (DELV):** [Download DELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/sources/erv/fasta-refseqs-erv/DELV-con.fna)
+-   **Springhare endogenous lentivirus (SpELV):** [Download SpELV-con](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/sources/erv/fasta-refseqs-erv/SpELV-con.fna)
 
 
 ### Supplemental Resources
 
--   **Genome feature annotations:** [View feature annotations](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/glue/build/erv/lentiErvReferences.glue)
--   **Auxiliary metadata in tabular format:** [View table](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/tabular/erv/erv-refseqs-side-data.tsv)
+-   **Genome feature annotations:** [View feature annotations](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/glue/build/erv/lentiErvReferences.glue)
+-   **Auxiliary metadata in tabular format:** [View table](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/main/tabular/erv/erv-refseqs-side-data.tsv)
 
 ### Annotated Consensus Reference Sequences (PDFs)
 
