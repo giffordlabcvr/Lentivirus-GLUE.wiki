@@ -31,6 +31,15 @@ Native Installation of Lentivirus-GLUE
 
     Once you've downloaded the desired `.sql.gz` file, decompress it and load it into your local MySQL system. Adjust the commands below to match your MySQL installation:
 
+```
+gunzip lentivirus_glue.sql.gz
+
+/usr/local/mysql/bin/mysql --user=gluetools --password=glue12345 GLUE_TOOLS < lentivirus_glue.sql
+```
+
+
+
+
 ## Local Project Build 
 
 Alternatively, if you prefer to build the project locally from scratch, follow these steps:
