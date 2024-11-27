@@ -12,7 +12,7 @@ Initial Development of the EIAV Extension Layer
 
 The wild horse population on Shackleford Banks, North Carolina, believed to descend from Spanish horses abandoned in the 16th century, has a unique genetic heritage. In the 1990s, a significant portion of this population was found to be infected with **Equine Infectious Anemia Virus (EIAV)**, a lentivirus related to HIV-1. Infected horses were relocated to a quarantine facility to preserve their genetic lineage.
 
-<img src="./images/eiav-shackleford.png">
+<img src="./images/eiav-shacklefordbanks-1.jpg">
 
 > The wild horses of Shackleford Banks are a unique population of feral horses that roam the Shackleford Banks, a barrier island in the Outer Banks of North Carolina, USA. It is believed that the Shackleford Banks horses are descendants of Spanish mustangs brought to the Americas during the colonial period, possibly as early as the 16th century. Shipwrecks, abandoned settlements, or intentional release by early settlers may have led to the establishment of the herd on the island.
 
