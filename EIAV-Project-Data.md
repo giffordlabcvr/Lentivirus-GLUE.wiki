@@ -5,7 +5,7 @@ The EIAV extension layer includes a set of genome-length EIAV reference sequence
 
 Details for each isolate and sequence can be found in the accompanying [data file](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/tabular/extension/equine/eiav-refseqs.tsv).
 
-A reference phylogeny was generated using maximum likelihood phylogenetic reconstruction, implemented in RAXML. An annotated phylogeny **[PDF](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/trees/internal/eiavReferencePhylogenyMidpointRerooted.tree.pdf)** is provided in this repository.
+A reference phylogeny was generated using maximum likelihood phylogenetic reconstruction, implemented in RAXML. An annotated phylogeny **[PDF](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/trees/eiavReferencePhylogenyMidpointRerooted.tree.pdf)** is provided in this repository.
 
 The reference phylogeny defines the following genotypes and subtypes:
 
