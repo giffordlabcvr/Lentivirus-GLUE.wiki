@@ -20,7 +20,7 @@ Lentivirus-GLUE contains master **reference sequences** for all known lentivirus
 - **Feline group**: [FIV (M25381)](https://www.ncbi.nlm.nih.gov/nuccore/M25381).
 - **Bovine group**: [BIV (M32690)](https://www.ncbi.nlm.nih.gov/nuccore/M32690).
 
-Reference sequences are linked to [metadata](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/tabular/core/lenti-core-reference-data.tsv)** in tabular format.
+Reference sequences are linked to [metadata](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/tabular/core/lenti-core-reference-data.tsv) in tabular format.
 
 
 We annotated the [locations of genome features](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/glue/build/core/lentiMasterReferences.glue) on master reference sequences.
