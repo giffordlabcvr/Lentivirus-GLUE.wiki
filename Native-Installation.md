@@ -1,5 +1,5 @@
-Native Installation of Lentivirus-GLUE
---------------------------------------
+Steps to Native Installation
+----------------------------
 
 1.  **Install GLUE Software Framework**\
     If you haven't installed GLUE yet, follow the [native installation instructions](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) in the [GLUE User Guide](https://github.com/giffordlabcvr/gluetools/wiki).
