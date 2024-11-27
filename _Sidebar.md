@@ -44,6 +44,8 @@
 
 * * * * *
 
+# External Documentation
+
 ## GLUE Concepts
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Schema)**
