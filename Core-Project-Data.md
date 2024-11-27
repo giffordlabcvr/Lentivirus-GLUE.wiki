@@ -8,9 +8,6 @@ Lentiviruses typically encode a range of ‘accessory’ genes in addition to th
 
 A **standard set of genome features** for lentiviruses has been defined, reflecting current knowledge, and [incorporated into Lentivirus-GLUE](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/glue/build/core/lentiFeatures.glue).
 
-The location of these genome features on master [reference sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Reference-Sequences).
-
-
 * * * * * 
 
 ## Reference Sequences
@@ -24,6 +21,10 @@ Lentivirus-GLUE contains master **reference sequences** for all known lentivirus
 - **Bovine group**: [BIV (M32690)](https://www.ncbi.nlm.nih.gov/nuccore/M32690).
 
 Reference sequences are linked to **[auxiliary data](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/tabular/core/lenti-core-reference-data.tsv)** in tabular format.
+
+
+We annotated the [locations of genome features](https://github.com/giffordlabcvr/Lentivirus-GLUE/blob/master/glue/build/core/lentiMasterReferences.glue) on master reference sequences.
+
 
 * * * * *
 
