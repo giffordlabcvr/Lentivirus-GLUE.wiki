@@ -14,6 +14,8 @@ This view began to shift in 2007 with the publication of the European rabbit gen
 
 <img src="./images/lenti-eve-relik.jpg">
 
+> The genomes of rabbits and hares (pcitured) contain loci derived from a lentivirus, called rabbit endogenous lentivirus K (RELIK), that invaded the leporid germline >12 million years ago.
+
 Since the discovery of RELIK, additional endogenous lentiviruses have been identified in a variety of mammals, including lemurs, mustelids, colugos, and springhares. These findings have painted a more nuanced picture of lentiviral evolution. While endogenous lentiviruses remain rare compared to those of other retroviral genera, their existence shows that lentiviruses have been infecting mammals for millions of years, occasionally leaving behind genomic fossils that offer invaluable insights into their ancient diversity and host-virus interactions.
 
 The rarity of endogenous lentiviruses raises intriguing questions about their biology and evolutionary history. Perhaps their genomic integration is less frequent or less likely to be preserved than that of other retroviruses. Alternatively, their sequences may degrade more rapidly due to evolutionary pressures, or their presence may be underrepresented in the genomes that have been studied to date. Regardless, the identification of these rare remnants has fundamentally reshaped our understanding of the lentivirus genus, pushing its origins back into deep evolutionary time.
