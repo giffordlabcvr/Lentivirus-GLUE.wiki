@@ -26,6 +26,7 @@
 
 ## Primate Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Development-Background)**
+2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Data)**
 
 ## FIV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/FIV-Project-Development-Background)**
