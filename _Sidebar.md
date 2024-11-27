@@ -7,7 +7,7 @@
 3. **[[Requirements]]**
 4. **[[Docker Installation]]**
 4. **[[Native Installation]]**
-6. **[Usage](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Usage-Overview)**
+6. **[[Usage Overview]]**
 
 ## Lentivirus Core Project
 
