@@ -36,7 +36,7 @@
 
 ## ERV Extension Project
 
-1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Lentivirus-GLUE-ERV-Project-Background)**
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Schema-Extensions)**
 3. **[[ERV Project Data]]**
 
