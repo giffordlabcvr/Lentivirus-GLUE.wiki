@@ -1,6 +1,17 @@
 If you have not done so already, install the GLUE software framework by following the [native installation instructions](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) in the [GLUE User Guide](https://github.com/giffordlabcvr/gluetools/wiki).
 
-Download the Lentivirus-GLUE repository, navigate into the top-level directory, and start the GLUE command line interpreter.
+
+
+
+## Local Project Build 
+
+Alternatively, if you prefer to build the project locally from scratch, follow these steps:
+
+1. **Navigate to the Lentivirus-GLUE Directory** 
+
+2. **Start the GLUE Command-Line Interpreter** 
+
+3. **Build the Core Project** 
 
 At the GLUE command prompt, run the 'buildLentivirusProject.glue' file as follows:
 
