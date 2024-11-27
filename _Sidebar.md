@@ -40,12 +40,6 @@
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Schema-Extensions)**
 3. **[Sequences and Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Extension-Layer-Data)**
 
-
-## Other Extension Projects
-
-1. **[[Feline lentiviruses]]**
-2. **[[Bovine lentiviruses]]**
-
 * * * * *
 
 ## GLUE Concepts
