@@ -23,8 +23,7 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Overview)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Extensions)**
-3. **[[Genome Features]]**
-4. **[[Reference Sequences]]**
+3. **[[Core Project Data]]**
 5. **[[Multiple Sequence Alignments]]**
 
 ## SRLV Extension Project
