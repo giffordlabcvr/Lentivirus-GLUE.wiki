@@ -24,14 +24,14 @@
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Project-Development-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Project-Data)**
 
+## Primate Extension Project
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Development-Background)**
+
 ## FIV Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/FIV-Project-Development-Background)**
 
 ## Bovine Extension Project
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Bovine-Project-Development-Background)**
-
-## Primate Extension Project
-1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Development-Background)**
 
 ## ERV Extension Project
 
