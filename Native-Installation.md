@@ -1,4 +1,4 @@
-If you have not done so already, install the GLUE software framework by following the [installation instructions](http://glue-tools.cvr.gla.ac.uk/#/installation) on the GLUE web site: 
+If you have not done so already, install the GLUE software framework by following the [native installation instructions](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) in the [GLUE User Guide](https://github.com/giffordlabcvr/gluetools/wiki).
 
 Download the Lentivirus-GLUE repository, navigate into the top-level directory, and start the GLUE command line interpreter.
 
