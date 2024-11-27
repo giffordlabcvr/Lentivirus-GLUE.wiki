@@ -1,7 +1,35 @@
-If you have not done so already, install the GLUE software framework by following the [native installation instructions](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) in the [GLUE User Guide](https://github.com/giffordlabcvr/gluetools/wiki).
+Native Installation of Lentivirus-GLUE
+--------------------------------------
 
+1.  **Install GLUE Software Framework**\
+    If you haven't installed GLUE yet, follow the [native installation instructions](https://github.com/giffordlabcvr/gluetools/wiki/Native-Installation) in the [GLUE User Guide](https://github.com/giffordlabcvr/gluetools/wiki).
 
+2.  **Download the Lentivirus-GLUE Repository**\
+    Clone or download the Lentivirus-GLUE repository from its official location.
 
+3.  **Download & Load the Prebuilt Database**
+
+    Prebuilt versions of the Lentivirus-GLUE database are available for different extensions. Select and download the appropriate version for your needs:
+
+    -   **Lentivirus-GLUE core project**:\
+        Download lentivirus_glue.sql.gz
+
+    -   **Lentivirus-GLUE core project + SRLV extension**:\
+        Download lentivirus_glue_srlv.sql.gz
+
+    -   **Lentivirus-GLUE core project + FIV extension**:\
+        Download lentivirus_glue_fiv.sql.gz
+
+    -   **Lentivirus-GLUE core project + EIAV extension**:\
+        Download lentivirus_glue_eiav.sql.gz
+
+    -   **Lentivirus-GLUE core project + Bovine extension**:\
+        Download lentivirus_glue_bovine.sql.gz
+
+    -   **Lentivirus-GLUE core project + ERV extension**:\
+        Download lentivirus_glue_erv.sql.gz
+
+    Once you've downloaded the desired `.sql.gz` file, decompress it and load it into your local MySQL system. Adjust the commands below to match your MySQL installation:
 
 ## Local Project Build 
 
