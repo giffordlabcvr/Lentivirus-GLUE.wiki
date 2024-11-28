@@ -17,16 +17,7 @@ The reference phylogeny defines the following genotypes and subtypes:
 -   **Genotype Brazil**: 
 -   **Genotype UK**: 
 
-* * * * *
 
-Sequence Metadata
------------------
-
-Additionally, this EIAV extension layer includes comprehensive metadata linked to each EIAV sequence. Metadata categories include:
-
--   Sequence information (length, publication date)
--   Taxonomic data (genotype, subtype)
--   Isolate data (host species, sampling date, location, isolation source)
 
 * * * * *
 
@@ -38,6 +29,12 @@ The EIAV extension layer contains a regularly updated set of EIAV sequences down
 These sequences are linked to standardized [metadata](#) extracted from GenBank XML using GLUE's `GenbankXmlPopulator` module. In cases where isolate data are missing from GenBank entries, we have supplemented these fields with values obtained through our EIAV origins investigation. Missing data are added to the Lentivirus-GLUE database using GLUE's `textFilePopulator` module, configured in this [XML file](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/modules/build/extension/eiav/sideDataImporterSrlv.xml).
 
 Genotype and subtype assignments for all nuccore sequences, previously calculated using a maximum likelihood-based [genotyping tool](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Genotyping-Tools) provided with this extension, are also imported from a [tabular file](https://github.com/giffordlabcvr/Lentivirus-GLUE-EIAV/blob/main/tabular/extension/eiav/eiav-mlca-results.tsv).
+
+Additionally, this EIAV extension layer includes comprehensive metadata linked to each EIAV sequence. Metadata categories include:
+
+-   Sequence information (length, publication date)
+-   Taxonomic data (genotype, subtype)
+-   Isolate data (host species, sampling date, location, isolation source)
 
 * * * * *
 
