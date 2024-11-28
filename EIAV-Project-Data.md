@@ -11,7 +11,11 @@ The reference phylogeny defines the following genotypes and subtypes:
 
 -   **Genotype American**: 
 -   **Genotype Asian**: 
--   **Genotype European**
+-   **Genotype European1**
+-   **Genotype European2**
+-   **Genotype Spain**: 
+-   **Genotype Brazil**: 
+-   **Genotype UK**: 
 
 * * * * *
 
