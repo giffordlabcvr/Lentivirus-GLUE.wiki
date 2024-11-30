@@ -15,26 +15,26 @@
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Core-Project-Extensions)**
 3. **[[Core Project Data]]**
 
-## SRLV Extension Project
+## SRLV Extension
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Development-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Project-Data)**
 3. **[Genotyping Tools](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/SRLV-Genotyping-Tools)**
 
-## EIAV Extension Project
+## EIAV Extension
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Project-Development-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/EIAV-Project-Data)**
 
-## Primate Extension Project
+## Primate Extension
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Development-Background)**
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Data)**
 
-## FIV Extension Project
+## FIV Extension
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/FIV-Project-Development-Background)**
 
-## Bovine Extension Project
+## Bovine Extension
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Bovine-Project-Development-Background)**
 
-## ERV Extension Project
+## ERV Extension
 
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Project-Background)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/ERV-Schema-Extensions)**
