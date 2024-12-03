@@ -37,7 +37,7 @@ docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:lat
 
 * * * * *
 
-### 3\. Install the Desired Lentivirus-GLUE Project
+### 3\. Install Lentivirus-GLUE or one of its Extension Projects
 
 Install your chosen Lentivirus-GLUE dataset into the `gluetools-mysql` container. Use the following command, replacing `<project_name>` with the specific project you wish to install:
 
