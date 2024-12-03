@@ -15,7 +15,7 @@ GLUE is packaged into two Docker images:
 
 ### 1. Install Docker
    
-Make sure you have Docker installed on your machine. Instructions for installing Docker can be found [here](https://docs.docker.com/get-docker/).
+Make sure you have Docker installed on your machine. Instructions for installing Docker can be found **[here](https://docs.docker.com/get-docker/)**.
 
 * * * * *
 
