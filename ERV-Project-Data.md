@@ -43,7 +43,7 @@ Figures illustrating snnotated paleovirus reference sequences, as collated from 
 
 ### Overview
 
-1.  **[FASTA sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/main/sources/erv/fasta-digs-erv)**: these sequences represent lentiviral ERVs identified in the **[whole genome sequences](https://www.ncbi.nlm.nih.gov/genome/browse)** of vertebrate species. ERVs were identified by screening genomes using the **[Database-Integrated Genome Screening Tool](https://giffordlabcvr.github.io/DIGS-tool/)**. A complete list of genome assemblies screened is available [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/vertebrate-genomes-screened.csv).
+1.  **[FASTA sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/main/sources/erv/fasta-digs-erv)**: these sequences represent lentiviral ERVs identified in the **[whole genome sequences](https://www.ncbi.nlm.nih.gov/genome/browse)** of vertebrate species. ERVs were identified by screening genomes using the **[database-Integrated Genome Screening Tool](https://giffordlabcvr.github.io/DIGS-tool/)**. A complete list of genome assemblies screened is available [here](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/blob/master/digs/vertebrate-genomes-screened.csv).
 
 2.  **[GenBank XML sequences](https://github.com/giffordlabcvr/Lentivirus-GLUE-ERV/tree/main/sources/erv/ncbi-curated-erv)**: ERV sequences that were generated via PCR and submitted to GenBank.
 
