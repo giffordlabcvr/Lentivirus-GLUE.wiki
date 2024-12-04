@@ -30,7 +30,8 @@
 2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Primate-Project-Data)**
 
 ## FIV Extension
-1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/FIV-Project-Development-Background)**
+1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/FIV-Project-Background)**
+2. **[Project Data](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/FIV-Project-Data)**
 
 ## Bovine Extension
 1. **[Background](https://github.com/giffordlabcvr/Lentivirus-GLUE/wiki/Bovine-Project-Development-Background)**
